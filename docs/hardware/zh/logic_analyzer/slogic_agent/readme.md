@@ -2,6 +2,11 @@
 title: SLogic 接入 AI Agent：让仪器自己做分析
 keywords: SLogic, LogicAnalyzer, AI Agent, sigrok-cli, Plugin, Skill, MCP, 协议逆向, SLogic32U3
 update:
+  - date: 2026-11-29
+    version: v0.6
+    author: Zepan
+    content:
+      - 接入路径一节补充网页版 SLogicWeb 的「智能体」入口，并链接到软件使用指南
   - date: 2026-10-06
     version: v0.5
     author: Sipeed
@@ -122,6 +127,8 @@ SLogic 生态目前有两种让 AI 参与调试的方式，按需选择：
 | **ALL LOGIC 内置 MCP** | 社区上位机 [ALL LOGIC](https://github.com/sipeed/ALL-LOGIC) 内置 MCP 接口，AI 客户端直接控制其采集与解码 | 习惯图形界面，想让 AI 在 GUI 里代操作 |
 
 两者互不冲突，可同时安装。本页只讲第一种。
+
+> **网页版也能接 AI。** 免安装的 [SLogicWeb](https://slogic.sipeed.com) 工具栏里有「智能体」入口：复制一段提示词给你的 Agent，它就能连到你打开的页面替你操作界面，采集和解码操作可以逐次批准。用法见[软件使用指南 · 让 AI 智能体操作网页版](../slogic32u3/Software_User_Guide.html#让-AI-智能体操作网页版)。
 
 ---
 

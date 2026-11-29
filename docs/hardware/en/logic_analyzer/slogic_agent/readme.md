@@ -2,6 +2,11 @@
 title: "SLogic with an AI Agent: Let the Instrument Do the Analysis"
 keywords: SLogic, LogicAnalyzer, AI Agent, sigrok-cli, Plugin, Skill, MCP, protocol reverse engineering, SLogic32U3
 update:
+  - date: 2026-11-29
+    version: v0.6
+    author: Zepan
+    content:
+      - Integration paths now mention the Agent entry in the web app SLogicWeb, linking to the Software Guide
   - date: 2026-10-06
     version: v0.5
     author: Sipeed
@@ -122,6 +127,8 @@ The SLogic ecosystem offers two ways to bring AI into debugging; pick by need:
 | **ALL LOGIC built-in MCP** | The community GUI [ALL LOGIC](https://github.com/sipeed/ALL-LOGIC) exposes an MCP interface for an AI client to drive its capture and decode | You prefer a GUI and want AI to operate inside it |
 
 The two do not conflict and can be installed together. This page covers only the first.
+
+> **The web app works with AI too.** The install-free [SLogicWeb](https://slogic.sipeed.com) has an **Agent** entry in its toolbar: copy one prompt to your Agent and it can attach to the page you have open and operate the UI for you, with capture and decoder actions approved one at a time. See [Software Guide · Let an AI agent operate the web app](../slogic32u3/Software_User_Guide.html#slogicweb-agent).
 
 ---
 

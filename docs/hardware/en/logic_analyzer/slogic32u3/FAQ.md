@@ -2,6 +2,12 @@
 title: SLogic32U3 FAQ
 keywords: SLogic32U3, FAQ, troubleshooting, udev, driver, sample rate, DFU
 update:
+  - date: 2026-11-29
+    version: v0.3
+    author: Zepan
+    content:
+      - Added the web app SLogicWeb as a way to enable ADC analog mode
+      - Added the question "The voltage readings of the analog waveform are clearly wrong?"
   - date: 2026-10-06
     version: v0.2
     author: Sipeed
@@ -107,6 +113,13 @@ USB enumeration failed, usually from a too-long or poor-quality cable. Use a sho
 
 ### How do I enable oscilloscope (analog) mode?
 
-Enable it in the ngscopeclient UI. ngscopeclient is now a single binary, with everything configured in the UI and no command-line arguments.
+Plug the ADC module into a channel port on the unit first, then switch the matching channel group to analog in the host app. Either of two host apps will do:
 
-Once enabled, the 32U3 merges D0–7 / D8–15 / D16–23 / D24–31 into 4 analog channels A0–A3 (8-bit); the optional ADC module is required. See [ngscopeclient](../ngscopeclient/ngscopeclient.md).
+- **SLogicWeb (web app)**: in the **Capture** panel, click **Analog** for that group, then pick the gain setting that matches the switch on the module. For the steps see [Software Guide · Analog waveforms with the ADC module](./Software_User_Guide.html#slogicweb-adc).
+- **ngscopeclient**: enable it in the UI. ngscopeclient is now a single binary, with everything configured in the UI and no command-line arguments. See [ngscopeclient](../ngscopeclient/ngscopeclient.md).
+
+Once enabled, the 32U3 merges D0–7 / D8–15 / D16–23 / D24–31 into 4 analog channels A0–A3 (8-bit); the optional ADC module is required. For how to connect the module and set its switch see [Hardware Guide · ADC oscilloscope module](./Hardware_Specification.html#optional-adc-oscilloscope-module).
+
+### The voltage readings of the analog waveform are clearly wrong?
+
+Most likely the gain setting selected in the host app does not match the switch on the module. The host cannot read the switch position, so you have to select the same setting in the host app. A waveform clipped flat at the top or bottom means the signal exceeds the current range: switch the module to a lower gain and change the setting in the host app to match.

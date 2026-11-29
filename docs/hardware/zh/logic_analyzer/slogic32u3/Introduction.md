@@ -2,6 +2,12 @@
 title: SLogic32U3 简介
 keywords: LogicAnalyzer, SLogic, SLogic32U3, USB3.2, 10Gbps, sigrok, SLogicView, SLogicWeb, ngscopeclient, 逻辑分析仪
 update:
+  - date: 2026-11-29
+    version: v0.9
+    author: Zepan
+    content:
+      - 上位机介绍改为网页版 SLogicWeb 在前，并注明浏览器可能跑不满速、满速采集用 SLogicView 等原生上位机
+      - ADC 模组的输入范围改按四档量程表述：±16 / ±8 / ±4 / ±2 V
   - date: 2026-11-10
     version: v0.8
     author: Sipeed
@@ -48,7 +54,7 @@ SLogic32U3 是 Sipeed SLogic 系列的旗舰逻辑分析仪，也是全球首款
 
 依托 USB3.2 Gen2 接口与板载 2 Gbit DDR3 弹性缓存，实际可持续回传 800 MB/s（6.4 Gbps），波形直接流入电脑内存甚至硬盘，不再受设备端缓存深度限制。数字输入支持 0~10 V 范围、0~6 V 可调阈值，并可选配 4 通道 ADC 模组，让同一台设备兼具采样示波器能力。
 
-上位机方面官方提供 SLogicView、ngscopeclient、sigrok-cli，另有免安装的网页版 **SLogicWeb**（[slogic.sipeed.com](https://slogic.sipeed.com)），连安卓手机都能直接用浏览器采集。
+上位机方面，最快上手的是免安装的网页版 **SLogicWeb**（[slogic.sipeed.com](https://slogic.sipeed.com)）：浏览器打开就能采集，连安卓手机都能用。浏览器的处理效率有限，高采样率、多通道时可能跑不满 800 MB/s（6.4 Gbps）的满速数据率，所以网页版只适合快速调试；需要满速采集时，请用官方提供的原生上位机 SLogicView、ngscopeclient 或 sigrok-cli。
 
 ![SLogic32U3 产品](./assets/DCIM/SLogic32U3-hero.jpg)
 
@@ -67,8 +73,8 @@ SLogic32U3 是 Sipeed SLogic 系列的旗舰逻辑分析仪，也是全球首款
 3. **350 MHz 数字信号带宽**：足以应对 SD UHS-I、eMMC HS200、Octal-SPI 等高速总线。
 4. **可调阈值 + 宽输入范围**：数字输入 0~10 V，逻辑阈值 0~6 V 可调（步进 0.1 V），适配 1.2V / 1.8V / 2.5V / 3.3V / 5V 等多种逻辑电平。
 5. **Mini-HDMI 同轴屏蔽探头**：32 通道分为 4 组、每组 8 通道合并到 1 个 Mini-HDMI 接口，15 cm 同轴屏蔽线相比普通杜邦线显著改善高速信号完整性。
-6. **可选 ADC → 示波器**：选配 4 通道 ADC 模组（8-bit，100 MSa/s，模拟带宽 10 MHz，安全输入 ±15 V），同一台设备兼作采样示波器，实现混合信号观测。
-7. **多套上位机 + 免安装网页版**：SLogicView（默认）、ngscopeclient、sigrok-cli 按需选择；网页版 **SLogicWeb** 无需安装，连安卓手机都能用。
+6. **可选 ADC → 示波器**：选配 4 通道 ADC 模组（8-bit，100 MSa/s，模拟带宽 10 MHz，四档量程 ±16 / ±8 / ±4 / ±2 V），同一台设备兼作采样示波器，实现混合信号观测。
+7. **免安装网页版 + 多套原生上位机**：网页版 **SLogicWeb** 无需安装，连安卓手机都能用，适合快速调试；需要满速采集时用原生上位机 SLogicView（首选）、ngscopeclient、sigrok-cli。
 8. **支持 Easy OTA**：固件可在线升级。
 
 ### 技术规格
@@ -87,25 +93,25 @@ SLogic32U3 是 Sipeed SLogic 系列的旗舰逻辑分析仪，也是全球首款
 | 可调阈值 (Vth) | 0 ~ 6 V，步进 0.1 V（低于 Vth 判为 0，高于判为 1） |
 | 输入阻抗 | 100 kΩ（数字输入） |
 | 触发能力 | 多通道 / 多边沿组合（SLogicView、sigrok-cli） |
-| 可选 ADC 模组 | 4 通道，8-bit，100 MSa/s，模拟带宽 10 MHz，安全输入 ±15 V |
+| 可选 ADC 模组 | 4 通道，8-bit，100 MSa/s，模拟带宽 10 MHz，四档量程 ±16 / ±8 / ±4 / ±2 V（最大 ±16 V） |
 | 接口/连接器 | 4 × Mini-HDMI（HDMI Type-C 1.4，每口 8 通道，同轴屏蔽） + USB-C |
 | 探头线 | 15 cm 同轴屏蔽线 + 特氟龙杜邦线 |
 | 供电 | USB 供电，额定 5 V @ 65 mA |
 | 外壳 / 尺寸 | CNC 铝合金，59 × 51 × 13 mm |
-| 兼容软件 | SLogicView、ngscopeclient、sigrok-cli、网页版 SLogicWeb；另有社区上位机 ALL LOGIC |
+| 兼容软件 | 网页版 SLogicWeb、SLogicView、ngscopeclient、sigrok-cli；另有社区上位机 ALL LOGIC |
 | 支持系统 | Windows 10/11 x64、Linux x86_64、macOS (Apple Silicon)、Android（浏览器） |
 | Easy OTA | 支持 |
 
 ### 生态兼容一览
 
-SLogic32U3 的上位机随 [SLogic 发布包](https://github.com/sipeed/SLogic/releases/latest) 一同提供：
+网页版 SLogicWeb 打开 [slogic.sipeed.com](https://slogic.sipeed.com) 即用；原生上位机随 [SLogic 发布包](https://github.com/sipeed/SLogic/releases/latest) 一同提供：
 
 | 上位机 | 定位 | 适合 |
 | - | - | - |
-| **SLogicView** | Sipeed 自研维护的图形界面，**默认选它** | 大多数人 |
+| **SLogicWeb（网页版）** | 浏览器直接用，**免安装**，最快上手；可能跑不满速 | **快速调试**、**安卓手机**、不想装软件 |
+| **SLogicView** | Sipeed 自研维护的原生图形界面，**满速采集用它** | 需要满速、长时间采集 |
 | **ngscopeclient** | GPU 加速、Filter Graph、混合信号 | 高级分析、配合 ADC 示波器模式 |
 | **sigrok-cli** | 命令行 | 自动化 / CI / 无头采集 / AI Agent |
-| **SLogicWeb（网页版）** | 浏览器直接用，**免安装** | 临时调试、**安卓手机**、不想装软件 |
 | ALL LOGIC | 社区优秀上位机，基于 DSView 二次开发 | 熟悉 DSView / DSLogic 的用户 |
 
 详细用法与选择建议见[软件使用指南](./Software_User_Guide.md)。

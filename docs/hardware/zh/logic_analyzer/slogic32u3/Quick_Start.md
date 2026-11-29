@@ -2,6 +2,12 @@
 title: SLogic32U3 快速上手
 keywords: SLogic32U3, 快速上手, 开箱, 安装, SLogicView, SLogicWeb, udev, 固件升级, OTA
 update:
+  - date: 2026-11-29
+    version: v0.4
+    author: Zepan
+    content:
+      - 安装软件一节改为网页版 SLogicWeb 在前，并注明浏览器可能跑不满速、满速采集请装 SLogicView
+      - 「第一次采集」开头加提示块，引导用网页版的读者去 SLogicWeb 使用步骤
   - date: 2026-11-09
     version: v0.3
     author: Sipeed
@@ -49,17 +55,19 @@ update:
 
 ## 安装软件
 
-SLogic32U3 有多套上位机可选。**默认用 SLogicView**，它是 Sipeed 自研维护的图形界面，也是本文档的基准。
+SLogic32U3 有多套上位机可选，按下面两步来：
 
-从 [GitHub Release](https://github.com/sipeed/SLogic/releases/latest) 下载对应平台的包：
+**最快的方式：网页版 SLogicWeb，不用装。** 用 Chrome / Edge 打开 **[slogic.sipeed.com](https://slogic.sipeed.com)**，免安装、免驱动，连安卓手机都能采集。用法见[软件使用指南 · SLogicWeb 网页版](./Software_User_Guide.html#SLogicWeb（网页版）)。
+
+> ⚠️ 浏览器的处理效率有限，高采样率、多通道时可能跑不满设备 800 MB/s（6.4 Gbps）的满速数据率，网页版只适合快速调试。**需要满速采集时，请安装 SLogicView 等原生上位机。**
+
+**需要满速采集：安装 SLogicView。** 它是 Sipeed 自研维护的原生图形界面，本页后面的「第一次采集」「查看与解码」以它为例。从 [GitHub Release](https://github.com/sipeed/SLogic/releases/latest) 下载对应平台的包：
 
 | 平台 | 文件后缀 | 说明 |
 | - | - | - |
 | Windows 10/11 x64 | `SLogicView-SLogic-x.y.z-windows-x86_64.exe` | 直接运行 |
 | Linux x86_64 | `SLogicView-SLogic-x.y.z-linux-x86_64.AppImage` | `chmod +x` 后直接运行 |
 | macOS (Apple Silicon) | `SLogicView-SLogic-x.y.z-macos-arm64.dmg` | 打开 dmg 后可直接运行，也可拖入「应用程序」 |
-
-> **完全不想装软件？** 直接用浏览器打开 **[slogic.sipeed.com](https://slogic.sipeed.com)**，免安装、免驱动，连安卓手机都能采集。详见[软件使用指南 · SLogicWeb 网页版](./Software_User_Guide.html#SLogicWeb（网页版）)。
 
 ---
 
@@ -107,7 +115,9 @@ SLogic32U3 有多套上位机可选。**默认用 SLogicView**，它是 Sipeed �
 
 ## 第一次采集
 
-以抓一路 UART 为例：
+> 🌐 **用网页版？** 不用装软件，直接照着 **[软件使用指南 · SLogicWeb 使用步骤](./Software_User_Guide.html#使用步骤)** 做，流程和下面一样。
+
+以抓一路 UART 为例，下面的界面和按钮以 SLogicView 为准。
 
 1. 启动上位机，在左上角选择 **Sipeed SLogic Analyzer** 设备。
 2. 设置**采样率**：建议为被测信号频率的 10~100 倍。例如 115200 波特率的 UART，选 10 MHz 足够。

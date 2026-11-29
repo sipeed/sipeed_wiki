@@ -2,6 +2,12 @@
 title: SLogic32U3 Quick Start
 keywords: SLogic32U3, Quick Start, unboxing, install, SLogicView, SLogicWeb, udev, firmware update, OTA
 update:
+  - date: 2026-11-29
+    version: v0.4
+    author: Zepan
+    content:
+      - Install section now leads with the web app SLogicWeb, noting that a browser may not reach full speed and that full-speed capture needs SLogicView
+      - Added a callout at the top of "First capture" pointing web app users to the SLogicWeb steps
   - date: 2026-11-09
     version: v0.3
     author: Sipeed
@@ -49,17 +55,19 @@ For optional accessories see [Hardware Guide · Accessories](./Hardware_Specific
 
 ## Install the software
 
-Several host apps are available for the SLogic32U3. **Use SLogicView by default** — it is Sipeed's own, maintained GUI and the baseline for this documentation.
+Several host apps are available for the SLogic32U3. Take it in two steps:
 
-Download the package for your platform from the [GitHub Release](https://github.com/sipeed/SLogic/releases/latest):
+**The fastest way: the web app SLogicWeb, nothing to install.** Open **[slogic.sipeed.com](https://slogic.sipeed.com)** in Chrome / Edge — no install, no driver, works even on an Android phone. For usage see [Software Guide · SLogicWeb](./Software_User_Guide.html#SLogicWeb-%28web-app%29).
+
+> ⚠️ A browser can only process data so fast: at high sample rates with many channels it may not keep up with the device's full 800 MB/s (6.4 Gbps) stream, so the web app is suited to quick debugging only. **When you need full-speed capture, install a native host app such as SLogicView.**
+
+**For full-speed capture: install SLogicView.** It is Sipeed's own, maintained native GUI, and the "First capture" and "View and decode" sections below use it as the example. Download the package for your platform from the [GitHub Release](https://github.com/sipeed/SLogic/releases/latest):
 
 | Platform | File suffix | How to run |
 | - | - | - |
 | Windows 10/11 x64 | `SLogicView-SLogic-x.y.z-windows-x86_64.exe` | run directly |
 | Linux x86_64 | `SLogicView-SLogic-x.y.z-linux-x86_64.AppImage` | `chmod +x`, then run |
 | macOS (Apple Silicon) | `SLogicView-SLogic-x.y.z-macos-arm64.dmg` | open the dmg to run directly, or drag the app into Applications |
-
-> **Don't want to install anything?** Just open **[slogic.sipeed.com](https://slogic.sipeed.com)** in a browser — no install, no driver, works even on an Android phone. See [Software Guide · SLogicWeb](./Software_User_Guide.html#SLogicWeb-%28web-app%29).
 
 ---
 
@@ -107,7 +115,9 @@ Steps:
 
 ## First capture
 
-Capturing one UART line, for example:
+> 🌐 **Using the web app?** Nothing to install — follow **[Software Guide · SLogicWeb steps](./Software_User_Guide.html#Steps)**; the flow is the same as below.
+
+Capturing one UART line, for example. The UI and button names below are those of SLogicView.
 
 1. Launch the host app and pick the **Sipeed SLogic Analyzer** device in the top-left.
 2. Set the **sample rate**: 10–100× the signal frequency is recommended. For a 115200-baud UART, 10 MHz is plenty.

@@ -2,6 +2,13 @@
 title: SLogic32U3 Hardware Guide
 keywords: SLogic32U3, hardware, Mini-HDMI, probe, ACT indicator, MODE, DFU, firmware, signal integrity, udev
 update:
+  - date: 2026-11-29
+    version: v0.7
+    author: Zepan
+    content:
+      - Rewrote the ADC oscilloscope module section: what it is, the gain and coupling DIP switch, how to connect it, which digital channels it uses
+      - Added the web app SLogicWeb as a way to enable the ADC module, linking to the steps in the Software Guide
+      - ADC input range is now given as the four ranges (±16 / ±8 / ±4 / ±2 V); the separate safe-input-voltage row is gone
   - date: 2026-11-10
     version: v0.6
     author: Sipeed
@@ -200,20 +207,68 @@ The included clips suit standard headers and larger leads. For fine-pitch packag
 
 ### Optional: ADC oscilloscope module {#optional-adc-oscilloscope-module}
 
-The SLogic32U3 can take an optional 4-channel ADC module that uploads the sampled pins **as 8-bit analog signals**, turning the same device into a sampling oscilloscope.
+A logic analyzer only tells you whether a signal is 0 or 1. Want a quick look at power-rail ripple, an analog output, or what an edge really looks like, without hauling out an oscilloscope? Plug an ADC module into the SLogic32U3.
+
+The ADC module is a small board that plugs into a Mini-HDMI channel port. It converts one analog signal into an 8-bit digital value and sends it to the unit over that port's 8 digital channels; the host app then turns it back into a voltage waveform. **One module is one analog channel and takes one channel port; an SLogic32U3 takes up to 4.** Ports without a module capture digitally as usual, and analog and digital are shown aligned on one timeline.
+
+It is meant for a portable, quick look at an analog waveform, not as a replacement for a bench oscilloscope.
 
 | Item | Specification |
 | - | - |
-| Channels | 4 |
+| Channels | 1 per module, up to 4 per unit |
 | Resolution | 8-bit |
 | Sample rate | 100 MSa/s |
 | Analog bandwidth | 10 MHz |
-| Safe input voltage | ±15 V |
+| Gain settings and ranges | 4 settings: 1× / 2× / 4× / 8×, giving ranges of ±16 / ±8 / ±4 / ±2 V; selected with the DIP switch on the module |
+| Maximum range | ±16 V (1× setting) |
+| Coupling | DC / AC, selected with the DIP switch on the module; DC as shipped |
+| Input connector | MMCX |
 | Input impedance | set by the probe |
 
 ![Optional ADC oscilloscope module](../../../zh/logic_analyzer/slogic32u3/assets/DCIM/adc-module-photo.jpg)
 
-To enable it: configure in the ngscopeclient UI. Each analog channel occupies the corresponding 8 digital inputs (D0–7 → A0, D8–15 → A1, D16–23 → A2, D24–31 → A3); groups left unused can still capture digitally at the same time. See [ngscopeclient](../ngscopeclient/ngscopeclient.md).
+> The photo shows an early version of the module, for a sense of its form only. The current version uses a DIP switch for gain and coupling and an MMCX input connector; the actual product may look different.
+
+<!-- TODO-IMG: replace adc-module-photo.jpg with a photo or render of the current ADC module (see the zh page) -->
+
+#### The switch on the module
+
+The module has a 3-position DIP switch: two positions select the gain and one selects the coupling. Which position does what, and which way to flip it, is marked in the silkscreen on the module.
+
+**Gain** has 4 settings. The higher the gain, the smaller the range and the finer the voltage resolution. The range each setting corresponds to in the host app:
+
+| Gain | 1× | 2× | 4× | 8× |
+| - | :-: | :-: | :-: | :-: |
+| Range shown in the host app | ±16 V | ±8 V | ±4 V | ±2 V |
+
+**Coupling** is DC or AC. DC coupling shows the full voltage of the signal; AC coupling blocks the DC component, which suits small ripple riding on a DC level.
+
+> ⚠️ **Tell the host app when you flip the switch.** The host cannot read the switch position; the host app converts samples to volts using the setting you selected. A mismatch does not damage anything, but voltage readings come out proportionally too large or too small.
+
+#### How to connect it
+
+In short: **whichever port the module is in, that is its analog channel number, and it uses that group's 8 digital channels.**
+
+| Channel port | Analog channel | Digital channels used |
+| :-: | :-: | :-: |
+| 0 | A0 | D0–D7 |
+| 1 | A1 | D8–D15 |
+| 2 | A2 | D16–D23 |
+| 3 | A3 | D24–D31 |
+
+1. Plug the module into any Mini-HDMI channel port on the front of the unit. The connector is keyed and only goes in one way.
+2. Plug digital probe cables into the other ports as usual. With 1 / 2 / 3 / 4 modules fitted, 24 / 16 / 8 / 0 digital channels remain.
+3. Connect the signal to the module's MMCX input and the ground lead to the ground of the circuit under test.
+4. Set the gain for the signal amplitude: if unsure, start at 1× (the largest range) and step the gain up once you can see the waveform.
+
+> ⚠️ Before connecting, make sure the signal does not exceed the range of the selected setting. The maximum range is ±16 V at 1×; do not connect anything beyond it. The module's ground is connected to the ground of the unit and the computer — it is **not isolated** — so it must not be used to measure mains or other high-voltage circuits that do not share that ground.
+
+#### Enabling it in the host app
+
+With the module plugged in, the matching channel group still has to be switched to analog in the host app before a waveform appears:
+
+- **SLogicWeb (web app)**: in the **Capture** panel, click **Analog** for that group and pick the gain setting. For the steps see [Software Guide · Analog waveforms with the ADC module](./Software_User_Guide.html#slogicweb-adc).
+- **ngscopeclient**: turn on analog mode in the UI; see [ngscopeclient](../ngscopeclient/ngscopeclient.md).
 
 ---
 

@@ -2,6 +2,12 @@
 title: SLogic32U3 常见问题
 keywords: SLogic32U3, FAQ, 常见问题, troubleshooting, udev, 驱动, 采样率, DFU
 update:
+  - date: 2026-11-29
+    version: v0.3
+    author: Zepan
+    content:
+      - ADC 模拟模式的启用方式补充网页版 SLogicWeb
+      - 新增「模拟波形的电压读数明显不对」一问
   - date: 2026-10-06
     version: v0.2
     author: Sipeed
@@ -107,6 +113,13 @@ USB 枚举失败，多因线缆过长或质量差。换一根更短、质量更�
 
 ### 如何启用示波器（模拟）模式？
 
-在 ngscopeclient 的 UI 中启用。ngscopeclient 现为单二进制程序，全部配置在界面中完成，无需命令行参数。
+先把 ADC 模组插到主机的通道口上，再在上位机里把对应的通道组切到模拟模式。两个上位机都可以：
 
-启用后 32U3 会把 D0–7 / D8–15 / D16–23 / D24–31 合并为 4 路 8-bit 模拟通道 A0–A3，需配合可选 ADC 模组。详见 [ngscopeclient](../ngscopeclient/ngscopeclient.md)。
+- **SLogicWeb（网页版）**：在「采集」面板里点对应那一组的「模拟」，再选和模组拨码一致的增益档。步骤见[软件使用指南 · 配合 ADC 模组看模拟波形](./Software_User_Guide.html#配合-ADC-模组看模拟波形)。
+- **ngscopeclient**：在 UI 中启用。ngscopeclient 现为单二进制程序，全部配置在界面中完成，无需命令行参数。详见 [ngscopeclient](../ngscopeclient/ngscopeclient.md)。
+
+启用后 32U3 会把 D0–7 / D8–15 / D16–23 / D24–31 合并为 4 路 8-bit 模拟通道 A0–A3，需配合可选 ADC 模组。模组怎么接、开关怎么拨见[硬件使用指南 · ADC 示波器模组](./Hardware_Specification.html#选配：ADC-示波器模组)。
+
+### 模拟波形的电压读数明显不对？
+
+多半是上位机里选的增益档和模组上的拨码不一致。主机读不到拨码的位置，要你在上位机里选同一档。波形顶部或底部被削平则说明信号超出了当前量程，把模组拨到增益更小的一档，并在上位机里同步修改。
