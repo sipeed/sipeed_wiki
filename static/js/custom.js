@@ -23,3 +23,7 @@ $("#editPage").parent().removeAttr("href").click(function() {
     }
 });
 
+
+// The theme renders the update history expanded. On pages with many entries it takes most of the first
+// screen, so collapse it by default; one click on "更新历史 / Update history" opens it.
+$("#update_history details").removeAttr("open");
