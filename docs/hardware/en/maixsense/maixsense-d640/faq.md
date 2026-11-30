@@ -39,7 +39,7 @@ No. Millimetres are the data unit, not a fixed error specification. In the recor
 
 ## The browser cannot find the camera or show distance
 
-The browser accesses cameras on the computer where the page is open. Connect the D640 to that computer, allow camera access, and use a trusted HTTPS page. Browser preview displays decodable video rather than raw metric depth. Use the desktop app for measurement and point clouds. See [Quick Start](./quick-start.md).
+For UVC, connect the D640 to the computer running the browser and allow camera access. For raw depth or point clouds, switch to NCM and check that the computer recognizes the camera’s USB network connection. See [Quick Start](./quick-start.md).
 
 ## A firmware or calibration update failed
 

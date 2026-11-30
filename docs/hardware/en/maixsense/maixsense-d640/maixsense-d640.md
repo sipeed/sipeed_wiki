@@ -73,11 +73,11 @@ Example applications:
 
 ## Software and guides
 
-Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [D640 online preview](https://maixsense.sipeed.com/d640) to view one video stream in a browser. Use the SDK for programming.
+Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [D640 online preview](https://maixsense.sipeed.com/d640/) to view depth and infrared images in a browser. Use the SDK for programming.
 
 | Tool | What it does |
 | :--- | :--- |
-| Online preview | View and record a pseudocolor or infrared video stream. See [Quick Start](./quick-start.md) |
+| Online preview | View depth and infrared images, save snapshots, or record video. Point clouds and MCAP recording require NCM. See [Quick Start](./quick-start.md) |
 | MaixSense Tool | Desktop viewing, distance measurement, point clouds, snapshots, MCAP recording, and device updates. See [Desktop App Guide](./gui.md) for Windows, Linux, and macOS availability |
 | SDK | C/C++ capture, synchronized frame sets, filtering, and point clouds. See [SDK Guide](./sdk.md) |
 | ROS2 | View images and point clouds, save data, and record sensor messages. See [ROS2 Guide](./ros2.md) |

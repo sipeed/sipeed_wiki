@@ -72,27 +72,92 @@ If there are no video devices, check the data cable, USB connection, and camera 
 
 ## Open the online preview
 
-The online preview shows pseudocolor depth video or grayscale infrared video without installing a desktop app. For millimetre measurements, point clouds, or synchronized capture, use [MaixSense Tool](./gui.md) or the [SDK](./sdk.md).
+Start with **UVC** for a quick preview. For distance measurements, point clouds, or device management, use **NCM**, which connects to the camera over USB networking.
 
-1. Open the [online preview](https://maixsense.sipeed.com/d640).
-2. Allow camera access when the browser asks.
-3. Use the device selector at the top to choose a UVC Camera video input. Confirm that the image updates.
+1. Connect the camera to your computer with a USB data cable and open the [online preview](https://maixsense.sipeed.com/d640/).
+2. Choose a connection mode at the top of the page. In **UVC**, allow camera access when prompted. In **NCM**, check that your computer recognizes the camera’s USB network connection.
+3. Select the device name in the upper left, for example `MSDxxxxxxx`. When the status shows **Previewing**, choose the views you want to see.
 
-![Pseudocolor video in the browser](../../../assets/maixsense/maixsense-d640/maix_sense_web_depth.jpg)
+![Browser prompt for camera access](../../../assets/maixsense/maixsense-d640/ms-d640-web-connect.jpg)
 
-One camera may expose several video inputs. Numbers such as `#1` and `#2` distinguish inputs, but do not consistently identify pseudocolor, left IR, or right IR. Switch between inputs to check. The browser opens one stream at a time.
+| Mode | Available features |
+| --- | --- |
+| UVC | View the camera’s pseudocolor depth and infrared video through the browser’s camera interface. |
+| NCM | Use the USB network to access raw depth, view point clouds, adjust the color mapping range, record MCAP, and manage the device. |
 
-## View and save
+## Choose the views
 
-- **Pseudocolor:** Colors represent a fixed 200–5000 mm display range. This does not mean valid measurements are available throughout that range. The video is for preview, not distance measurement.
-- **Infrared:** Select an infrared input to view one grayscale stream.
-- **Rotate and zoom:** Use the video menu to rotate the view from 0° to 360° or zoom from 1× to 2×. Use the fullscreen icon for a larger view.
-- **Save an image:** Click the snapshot icon to save the displayed picture.
-- **Record video:** Record the displayed view as a silent WebM video. Switching devices ends the current recording.
+1. Select **Live view** at the top of the page.
+2. Select **Depth color**, **Raw depth**, **Left IR**, or **Right IR**. You can view depth and infrared images together. For depth, choose one view at a time. **Depth color** uses colors to show relative distance. **Raw depth** is displayed in grayscale.
 
-![Infrared video in the browser](../../../assets/maixsense/maixsense-d640/maix_sense_web_preview_ir.jpg)
+![Pseudocolor depth in Live view](../../../assets/maixsense/maixsense-d640/ms-d640-web-depth.jpg)
 
-> The browser preview does not read raw 16-bit depth values and does not provide pixel measurements, point clouds, or synchronized three-stream capture. A WebM video cannot replace raw depth data or a synchronized MCAP recording.
+### Measure distance in a region
+
+1. Switch to **NCM** and open **Depth color** or **Raw depth**.
+2. Hold the left mouse button and drag a box around the area you want to measure.
+3. Read the average distance in millimetres (mm) in the lower-right corner. If the box has no valid depth readings, the result shows **—**.
+
+![Left infrared grayscale image in Live view](../../../assets/maixsense/maixsense-d640/ms-d640-web-left-ir.jpg)
+
+## View and export a point cloud
+
+1. Switch to **NCM**, select your camera, and confirm that it is online.
+2. Select **Point cloud**. A live 3D point cloud appears when the camera receives valid depth data.
+3. Drag with the left mouse button to orbit, or scroll to zoom. Use the download icon in the toolbar to export the current point cloud as a PLY file.
+
+![Live point cloud over NCM](../../../assets/maixsense/maixsense-d640/ms-d640-web-point-cloud.jpg)
+
+## Save snapshots and recordings
+
+To take a snapshot, click the camera icon in the toolbar and save the PNG. To record, click the round record icon and choose a format. Stop the recording when you are done and save the file.
+
+| Format | Use |
+| --- | --- |
+| MP4 | Save the current primary view for playback or sharing. The browser must support MP4 recording. |
+| MCAP | Record synchronized infrared images and IMU data over NCM for replay with visual-inertial odometry (VIO) tools. |
+
+![Recording menu with MP4 and MCAP options](../../../assets/maixsense/maixsense-d640/ms-d640-web-record.jpg)
+
+## Adjust the view and exposure
+
+### Set the near and far color limits
+
+In **NCM**, select **Depth color** and open **Color mapping range** from the toolbar. Start with automatic range. To map colors to a specific distance interval, turn it off, enter the near and far limits in millimetres, and check how the colors change.
+
+![Automatic color mapping with near and far distance controls](../../../assets/maixsense/maixsense-d640/ms-d640-web-setting-color-mapping-range.jpg)
+
+### Zoom or rotate the view
+
+Click the magnifying glass in the toolbar. Use **Scale** to resize the view and **Rotation** to change its orientation.
+
+![Scale and rotation controls](../../../assets/maixsense/maixsense-d640/ms-d640-web-setting-zoom-rotation.jpg)
+
+### Adjust exposure and gain
+
+Start with auto exposure. If the image is too dark or bright, open **Exposure & gain**, turn off auto exposure, and adjust exposure time or gain in small steps while watching the infrared images. The settings apply to both cameras.
+
+![Exposure and gain panel](../../../assets/maixsense/maixsense-d640/ms-d640-web-setting-exposure.jpg)
+
+## Manage models and firmware
+
+Connect over NCM and click the cube icon in the top bar to open **Device management**.
+
+### Upload or switch a depth model
+
+1. Open **Models** to check device storage, model dimensions, and the active model.
+2. Click **Upload ZIP** and choose a model package for the D640.
+3. Click **Switch** next to the target model. Wait for it to show **Active**, then check the depth view.
+
+![Model list and ZIP upload in Device management](../../../assets/maixsense/maixsense-d640/ms-d640-web-update-model.jpg)
+
+### Update firmware
+
+1. Open **Firmware management** and check the current version.
+2. Click **Update firmware**, select a D640 ZIP firmware package intended for web updates, and confirm.
+3. Keep the camera powered and connected by USB. It disconnects briefly during installation. When it comes back online, check the version in **Firmware management**.
+
+![Firmware update in Device management](../../../assets/maixsense/maixsense-d640/ms-d640-web-update-firmware.jpg)
 
 ## Next steps
 
