@@ -52,9 +52,8 @@ MaixSense D640 提供 50 mm 和 100 mm 两种基线版本，可按目标距离�
 | 主控芯片 | 双核处理器，集成 NPU，算力 2.4 TOPS |
 | 图像传感器 | 双目全局快门图像传感器，单目分辨率 640 × 480 像素 |
 | 光学滤光 | 650 nm / 850 nm 双波段带通滤光片 |
-| 深度图分辨率 | 640 × 384 像素 |
-| 深度图帧率 | 12 fps |
-| 红外图像帧率 | 30 fps |
+| 深度图 | 640 × 384 @ 12 fps <br> 480 × 352 @ 20 fps |
+| 红外图 | 左目：640 × 480 @ 30 fps <br> 右目：640 × 480 @ 30 fps |
 | 基线 | 短基线：50 mm，长基线：100 mm |
 | 测量范围 | 短基线：0.25～2.0 m，长基线：0.5～4.0 m |
 | 视场角（FOV） | 水平 57° × 垂直 43°，对角 70° |
@@ -74,7 +73,12 @@ MaixSense D640 提供 50 mm 和 100 mm 两种基线版本，可按目标距离�
 
 ## 软件功能与入口
 
-首次使用请先按[快速上手](./quick-start.md)连接设备，再用上位机（MaixSense Tool）查看画面、测距或录制深度数据。也可以打开[D640 在线预览](https://maixsense.sipeed.com/d640/)在浏览器中查看深度与红外画面。需要编程集成时使用 SDK。
+在线预览：
+
+![MaixSense Tool 主界面](../../../assets/maixsense/maixsense-d640/ms-d640-web-three-view.jpg)
+
+
+首次使用请先按[快速上手](./quick-start.md)连接设备，再用上位机（MaixSense Tool）查看画面、测距或录制深度数据。也可以打开[MaixSense D640 在线预览](https://maixsense.sipeed.com/d640/)在浏览器中查看深度与红外画面。需要编程集成时使用 SDK。
 
 | 软件 | 主要功能与入口 |
 | :--- | :--- |
@@ -83,8 +87,6 @@ MaixSense D640 提供 50 mm 和 100 mm 两种基线版本，可按目标距离�
 | SDK | C/C++ 采集、帧组同步、滤波与点云，见 [SDK 开发指南](./sdk.md) |
 | ROS2 | 查看图像和点云、保存与录制机器人传感器数据，见 [ROS2 使用指南](./ros2.md) |
 | Agent | 通过对话采集图像、保存文件并检查结果，见 [Agent 使用指南](./ai_agent.md) |
-
-![MaixSense Tool 主界面](../../../assets/maixsense/maixsense-d640/maix_sense_tool_main.jpg)
 
 
 

@@ -52,9 +52,8 @@ Example applications:
 | Processor | Dual-core processor with integrated 2.4 TOPS NPU |
 | Image sensors | Two global-shutter sensors, 640 × 480 pixels each |
 | Optical filter | Dual-band 650 nm / 850 nm bandpass filter |
-| Depth resolution | 640 × 384 pixels |
-| Depth frame rate | 12 fps |
-| Infrared frame rate | 30 fps |
+| Depth image | 640 × 384 @ 12 fps <br> 480 × 352 @ 20 fps |
+| Infrared image | Left: 640 × 480 @ 30 fps <br> Right: 640 × 480 @ 30 fps |
 | Baseline | Short: 50 mm. Long: 100 mm |
 | Measurement range | Short: 0.25–2.0 m. Long: 0.5–4.0 m |
 | Field of view | 57° horizontal × 43° vertical, 70° diagonal |
@@ -73,7 +72,11 @@ Example applications:
 
 ## Software and guides
 
-Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [D640 online preview](https://maixsense.sipeed.com/d640/) to view depth and infrared images in a browser. Use the SDK for programming.
+The online preview can show depth and both infrared views together.
+
+![Online preview showing depth and both infrared views](../../../assets/maixsense/maixsense-d640/ms-d640-web-three-view.jpg)
+
+Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [MaixSense D640 online preview](https://maixsense.sipeed.com/d640/) to view depth and infrared images in a browser. Use the SDK for programming.
 
 | Tool | What it does |
 | :--- | :--- |
@@ -82,8 +85,6 @@ Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense 
 | SDK | C/C++ capture, synchronized frame sets, filtering, and point clouds. See [SDK Guide](./sdk.md) |
 | ROS2 | View images and point clouds, save data, and record sensor messages. See [ROS2 Guide](./ros2.md) |
 | Agent | Capture images, save files, and check results through a conversation. See [Agent Guide](./ai_agent.md) |
-
-![MaixSense Tool main window](../../../assets/maixsense/maixsense-d640/maix_sense_tool_main.jpg)
 
 ## Image outputs
 
