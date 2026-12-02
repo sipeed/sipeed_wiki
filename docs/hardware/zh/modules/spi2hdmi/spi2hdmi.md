@@ -226,4 +226,4 @@ ILI9341 兼容指令：
 ## 相关链接
 
 - 例程代码：[github.com/sipeed/SPI2HDMI_demo](https://github.com/sipeed/SPI2HDMI_demo)
-- 购买：[淘宝](https://item.taobao.com/item.htm?id=1105611124246) · [速卖通 AliExpress](https://www.aliexpress.com/item/1005013752784882.html)
+- 购买：[淘宝](https://item.taobao.com/item.htm?id=1105611124246) · [官方商城](https://shop.sipeed.com/store/SPI2HDMI) · [速卖通 AliExpress](https://www.aliexpress.com/item/1005013752784882.html)
