@@ -225,11 +225,11 @@ It is meant for a portable, quick look at an analog waveform, not as a replaceme
 | Input connector | MMCX |
 | Input impedance | set by the probe |
 
-![Optional ADC oscilloscope module](../../../zh/logic_analyzer/slogic32u3/assets/DCIM/adc-module-photo.jpg)
+![Optional ADC oscilloscope module](../../../zh/logic_analyzer/slogic32u3/assets/DCIM/adc-module-v2.jpg)
 
-> The photo shows an early version of the module, for a sense of its form only. The current version uses a DIP switch for gain and coupling and an MMCX input connector; the actual product may look different.
+![ADC module plugged into a channel port on the host](../../../zh/logic_analyzer/slogic32u3/assets/DCIM/adc-module-on-host.jpg)
 
-<!-- TODO-IMG: replace adc-module-photo.jpg with a photo or render of the current ADC module (see the zh page) -->
+> The module has an acrylic cover printed with the DIP-switch table for gain and coupling.
 
 #### The switch on the module
 

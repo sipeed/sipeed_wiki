@@ -226,11 +226,11 @@ ADC 模组是一块插在 Mini-HDMI 通道口上的小板。它把一路模拟�
 | 输入接口 | MMCX |
 | 输入阻抗 | 由探头决定 |
 
-![可选 ADC 示波器模组](./assets/DCIM/adc-module-photo.jpg)
+![可选 ADC 示波器模组](./assets/DCIM/adc-module-v2.jpg)
 
-> 上图为早期版本的模组，仅供了解形态。现行版本改用拨码开关切换增益和耦合，输入改为 MMCX 接口，外观以实物为准。
+![ADC 模组插在主机通道口上](./assets/DCIM/adc-module-on-host.jpg)
 
-<!-- TODO-IMG：此处待补现行版 ADC 模组的白底实拍或渲染图（带外壳、能看清拨码开关和 MMCX 接口），替换上面的早期版本照片 adc-module-photo.jpg；另需一张模组插在主机通道口上、接好探头线的实拍，放到下面「怎么接」一节 -->
+> 模组带亚克力面板，面板上印有增益档和耦合方式的拨码对照。
 
 #### 模组上的开关
 

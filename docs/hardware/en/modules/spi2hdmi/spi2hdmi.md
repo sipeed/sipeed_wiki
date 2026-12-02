@@ -226,4 +226,4 @@ No, the module only receives data. Rotation also has to be done on the MCU side.
 ## Links
 
 - Example code: [github.com/sipeed/SPI2HDMI_demo](https://github.com/sipeed/SPI2HDMI_demo)
-- Where to buy: coming soon
+- Where to buy: [AliExpress](https://www.aliexpress.com/item/1005013752784882.html) · [Taobao (China)](https://item.taobao.com/item.htm?id=1105611124246)
