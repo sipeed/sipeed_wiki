@@ -120,4 +120,5 @@ NanoKVM Go 配备 1.83 英寸触摸屏，用于显示网络、分辨率和运行
 
 - [GitHub Issues](https://github.com/sipeed/NanoKVM-Go/issues)
 - [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
+- [Discord](https://discord.gg/V4sAZ9XWpN)
 - QQ 交流群：703230713

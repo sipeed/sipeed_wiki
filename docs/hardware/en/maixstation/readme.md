@@ -15,4 +15,5 @@ Documentation is being prepared. Stay tuned.
 
 - Website: [sipeed.com/maixstation](https://sipeed.com/maixstation)
 - Compute card: [MaixBlade](./maixblade.md)
+- Discord - #maixstation: [Join](https://discord.gg/KJzU97cmFD)
 - Contact: support@sipeed.com

@@ -246,6 +246,7 @@ port: 10559
 ## 交流方式
 
 - **交流论坛: [maixhub.com/discussion](https://maixhub.com/discussion)**
+- **Discord Sipeed Lab** : [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
 - **QQ 交流群：[834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)**
 - 直接本页下方留言
 - 前往**[Github项目主页](https://github.com/sipeed/TangMega-138K-example)**提交issue

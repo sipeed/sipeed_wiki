@@ -256,7 +256,8 @@ MaixCAM2 其基于爱芯的 AX630C 芯片，所以也可以参考它们的资料
 * [Bilibili](https://bilibili.com) 搜索 `MaixCAM` 或者 `MaixPy`
 * [makerworld.com](https://makerworld.com/)(推荐) 或者 [makerworld.com.cn](https://makerworld.com.cn) 搜索 `MaixCAM`
 * QQ 群: 862340358
-* Telegram: [MaixPy](https://t.me/maixpy)
+* Telegram: [Sipeed](https://t.me/sipeed)
+* Discord: [Sipeed Lab](https://discord.gg/V4sAZ9XWpN)
 
 ## 购买
 

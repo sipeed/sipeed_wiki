@@ -35,8 +35,8 @@ The sharing location is the FAQ page of the corresponding product in the table b
 | Sipeed Community | Address |
 | -------- | ---- |
 | MaixHub (recommended) <br> Sipeed's AI platform and sharing community | 1. [Model sharing](https://maixhub.com/model/zoo)<br>2. [Project sharing](https://maixhub.com/share)<br>3. [Experience sharing](https://maixhub.com/share?type=2)<br>4. [Embedded application sharing](https://maixhub.com/app)|
-| Sipeed Community (recommended) <br> Will be migrated to MaixHub in July <br> Currently only recommended to ask questions | [bbs.sipeed.com](https://bbs.sipeed.com) |
+| MaixHub Discussions | [maixhub.com/discussion](https://maixhub.com/discussion) |
 | Telegram | [t.me/sipeed](https://t.me/sipeed) |
-| Telegram MaixPy | [t.me/maixpy](https://t.me/maixpy) |
+| Discord Sipeed Lab | [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN) |
 | X  | [x.com/SipeedLab](https://x.com/SipeedLab) |
 | FPGA Reddit | [GowinFPGA](https://www.reddit.com/r/GowinFPGA/) |

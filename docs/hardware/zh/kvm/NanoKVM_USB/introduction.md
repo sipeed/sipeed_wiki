@@ -64,4 +64,5 @@ NanoKVM-USB 捕捉HDMI图像信号，通过USB3.0传输给HOST主机，与普通
 
 - [Github issues](https://github.com/sipeed/NanoKVM)
 - [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
+- [Discord](https://discord.gg/V4sAZ9XWpN)
 - QQ 交流群: 703230713

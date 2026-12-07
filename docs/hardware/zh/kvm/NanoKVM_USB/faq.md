@@ -110,4 +110,5 @@ keywords: NanoKVM-USB, Lichee, PiKVM, RISCV, tool
 
 + [Github issues](https://github.com/sipeed/NanoKVM)
 + [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ 交流群: 703230713

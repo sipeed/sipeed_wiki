@@ -81,6 +81,7 @@ If you encounter any issues or have suggestions during use, please provide feedb
 
 + [Github Issues](https://github.com/sipeed/NanoKVM-Pro/issues)
 + [MaixHub Forum](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ Group: 703230713
 
 > [1] In scenarios with only loop-out, the capture function can be turned off to directly loop out 4K60 images; when loop-out and capture are running simultaneously, it can achieve 4K30FPS.

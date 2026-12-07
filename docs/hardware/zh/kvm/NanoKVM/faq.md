@@ -211,5 +211,6 @@ EDID data verified successfully
 ## 反馈方式
 
 * MaixHub 论坛：https://maixhub.com/discussion/nanokvm
+* Discord：https://discord.gg/V4sAZ9XWpN
 * GitHub ：https://github.com/sipeed/NanoKVM
 * QQ 群: 703230713

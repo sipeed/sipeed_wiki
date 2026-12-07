@@ -200,4 +200,5 @@ iPad Pro 修复 iPhone 拖拽后，有鼠标显示但是无法控制鼠标，这
 
 + [Github issues](https://github.com/sipeed/NanoKVM-Go/issues)
 + [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ 交流群: 703230713

@@ -256,6 +256,7 @@ port: 10559
 ## 交流方式
 
 - **交流论坛: [maixhub.com/discussion](https://maixhub.com/discussion)**
+- **Discord Sipeed Lab** : [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
 - **QQ 交流群：[834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)**
 - 直接本页下方留言
 - 商业邮箱 : [support@sipeed.com](support@sipeed.com)

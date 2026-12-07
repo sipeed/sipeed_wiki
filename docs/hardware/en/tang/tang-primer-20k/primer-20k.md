@@ -287,7 +287,8 @@ github ：https://github.com/sipeed/TangPrimer-20K-example
 ## Communication
 
 - **Reddit** : [reddit.com/r/GowinFPGA/](reddit.com/r/GowinFPGA/)
-- **Telegram** : [t.me/sipeed](t.me/sipeed)
+- **Telegram** : [https://t.me/sipeed](https://t.me/sipeed)
+- **Discord Sipeed Lab** : [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
 - Leave message in the end of this page
 - Business email : [support@sipeed.com](support@sipeed.com)
 

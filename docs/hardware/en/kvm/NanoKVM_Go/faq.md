@@ -202,4 +202,5 @@ If both the data USB-C port and the **Auxiliary USB-C port (lightning icon, Powe
 
 + [Github issues](https://github.com/sipeed/NanoKVM-Go/issues)
 + [MaixHub forum](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ group: 703230713

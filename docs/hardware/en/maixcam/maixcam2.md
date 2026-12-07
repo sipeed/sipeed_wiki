@@ -251,7 +251,8 @@ MaixCAM2 is based on the AX630C chip from Axera, so their resources can also be 
 * Search `MaixCAM` or `MaixPy` on [Bilibili](https://bilibili.com)
 * Search `MaixCAM` on [makerworld.com](https://makerworld.com/) (recommended) or [makerworld.com.cn](https://makerworld.com.cn)
 * QQ Group: 862340358
-* Telegram: [MaixPy](https://t.me/maixpy)
+* Telegram: [Sipeed](https://t.me/sipeed)
+* Discord: [Sipeed Lab](https://discord.gg/V4sAZ9XWpN)
 
 ## Purchase
 

@@ -81,6 +81,7 @@ IP-KVM系列产品是远程桌面的硬件外挂，通过HDMI捕捉画面，通�
 
 + [Github issues](https://github.com/sipeed/NanoKVM-Pro/issues)
 + [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ 交流群: 703230713
 
 > [1] 在仅环出场景下可以单独关闭采集功能来直接环出4K60的画面；环出+采集同时运行时可以达到4K30FPS；

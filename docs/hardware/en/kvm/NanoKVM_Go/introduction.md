@@ -120,4 +120,5 @@ If you encounter an issue or have a suggestion, use one of the following channel
 
 - [GitHub Issues](https://github.com/sipeed/NanoKVM-Go/issues)
 - [MaixHub forum](https://maixhub.com/discussion/nanokvm)
+- [Discord](https://discord.gg/V4sAZ9XWpN)
 - QQ group: 703230713
