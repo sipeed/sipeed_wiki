@@ -57,7 +57,7 @@ class: faq
 | Sipeed 国外社区 | 地址 |
 | -------- | ---- |
 | Telegram | [t.me/sipeed](https://t.me/sipeed) |
-| Telegram MaixPy | [t.me/maixpy](https://t.me/maixpy) |
+| Discord Sipeed Lab | [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN) |
 | X  | [x.com/SipeedLab](https://x.com/SipeedLab) |
 | MaixHub  | [maixhub.com/share](https://maixhub.com/share) |
 

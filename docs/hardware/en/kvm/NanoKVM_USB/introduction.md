@@ -65,4 +65,5 @@ If you encounter any issues or have suggestions, please contact us through the f
 
 - [Github issues](https://github.com/sipeed/NanoKVM)
 - [MaixHub Forum](https://maixhub.com/discussion/nanokvm)
+- [Discord](https://discord.gg/V4sAZ9XWpN)
 - QQ Group: 703230713

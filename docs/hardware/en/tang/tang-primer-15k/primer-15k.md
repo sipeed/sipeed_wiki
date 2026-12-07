@@ -238,7 +238,8 @@ Example code [github](https://github.com/sipeed/TangPrimer-15K-example)
 ## Communication Methods
 
   - **Reddit** : [reddit.com/r/GowinFPGA/](reddit.com/r/GowinFPGA/)
-  - **Telegram** : [t.me/sipeed](t.me/sipeed)
+  - **Telegram** : [https://t.me/sipeed](https://t.me/sipeed)
+  - **Discord Sipeed Lab** : [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
   - Discussion forum: [maixhub.com/discussion](https://maixhub.com/discussion)
   - QQ discussion group: [834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)
   - Leave a message directly below this page

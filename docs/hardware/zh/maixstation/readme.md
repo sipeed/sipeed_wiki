@@ -15,4 +15,5 @@ MaixStation 是 Sipeed 的本地大模型桌面小主机。
 
 - 官网：[sipeed.com/maixstation](https://sipeed.com/maixstation)
 - 算力卡：[MaixBlade](./maixblade.md)
+- Discord - #maixstation：[加入](https://discord.gg/KJzU97cmFD)
 - 联系我们：support@sipeed.com

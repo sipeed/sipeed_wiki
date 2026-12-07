@@ -286,7 +286,7 @@ Place the game ROMs you wish to play into their corresponding directories.
   For technical support and business inquiries, please contact us via email: [support@sipeed.com](mailto:support@sipeed.com)  
 
   - **Reddit** : [reddit.com/r/GowinFPGA/](reddit.com/r/GowinFPGA/)
-  - **Telegram** : [t.me/sipeed](t.me/sipeed)
+  - **Telegram** : [https://t.me/sipeed](https://t.me/sipeed)
   - Discussion forum: [maixhub.com/discussion](https://maixhub.com/discussion)
   - Discord: [https://discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
   - QQ discussion group: [834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)

@@ -85,4 +85,5 @@ NanoKVM-Cube 和 NanoKVM-PCIe 共用同一套镜像和应用, 自动适配不同
 
 + [Github issues](https://github.com/sipeed/NanoKVM)
 + [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ 交流群: 703230713

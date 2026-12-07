@@ -93,5 +93,6 @@ NanoKVM Cube/PCIe 软件现已完全开源：[KVM应用开源位置](https://git
 
 + [Github issues](https://github.com/sipeed/NanoKVM) 
 + [MaixHub 论坛](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ 交流群: 703230713
 

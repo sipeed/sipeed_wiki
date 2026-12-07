@@ -106,4 +106,5 @@ Recommended Solutions:
 
 + [GitHub Issues](https://github.com/sipeed/NanoKVM)
 + [MaixHub Forum](https://maixhub.com/discussion/nanokvm)
++ [Discord](https://discord.gg/V4sAZ9XWpN)
 + QQ Group: 703230713

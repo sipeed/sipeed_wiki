@@ -462,7 +462,8 @@ update:
 
 - **交流论坛: [maixhub.com/discussion](https://maixhub.com/discussion)**
 - **QQ 交流群：[834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)**
-- **Telegram** : [t.me/sipeed](t.me/sipeed)
+- **Telegram** : [https://t.me/sipeed](https://t.me/sipeed)
+- **Discord Sipeed Lab** : [discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
 - **Reddit** : [reddit.com/r/GowinFPGA/](reddit.com/r/GowinFPGA/)
 - 商业邮箱 : [support@sipeed.com](support@sipeed.com)
 - 直接本页下方留言

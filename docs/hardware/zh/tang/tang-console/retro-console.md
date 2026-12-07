@@ -273,7 +273,7 @@ update:
 
 - **交流论坛:[maixhub.com/discussion](https://maixhub.com/discussion)**
 - **QQ 交流群：[834585530](https://jq.qq.com/?_wv=1027&k=wBb8XUan)**
-- 电报群组：[t.me/sipeed](t.me/sipeed)
+- 电报群组：[https://t.me/sipeed](https://t.me/sipeed)
 - Discord：[https://discord.gg/V4sAZ9XWpN](https://discord.gg/V4sAZ9XWpN)
 - 直接本页下方留言
 

@@ -282,5 +282,6 @@ vi /etc/kvm/server.yaml
 ## Feedback Methods
 
 - MaixHub Forum: https://maixhub.com/discussion/nanokvm
+- Discord: https://discord.gg/V4sAZ9XWpN
 - GitHub: https://github.com/sipeed/NanoKVM
 - QQ Group: 703230713
