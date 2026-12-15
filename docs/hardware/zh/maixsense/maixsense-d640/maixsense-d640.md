@@ -78,7 +78,7 @@ MaixSense D640 提供 50 mm 和 100 mm 两种基线版本，可按目标距离�
 ![MaixSense Tool 主界面](../../../assets/maixsense/maixsense-d640/ms-d640-web-three-view.jpg)
 
 
-首次使用请先按[快速上手](./quick-start.md)连接设备，再用上位机（MaixSense Tool）查看画面、测距或录制深度数据。也可以打开[MaixSense D640 在线预览](https://maixsense.sipeed.com/d640/)在浏览器中查看深度与红外画面。需要编程集成时使用 SDK。
+首次使用请先按[快速上手](./quick-start.md)连接设备，再用上位机（MaixSense Tool）查看画面、测距或录制深度数据。也可以打开[MaixSense D640 在线预览](https://depth.sipeed.com/)在浏览器中查看深度与红外画面。需要编程集成时使用 SDK。
 
 | 软件 | 主要功能与入口 |
 | :--- | :--- |

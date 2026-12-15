@@ -74,7 +74,7 @@ If there are no video devices, check the data cable, USB connection, and camera 
 
 Start with **UVC** for a quick preview. For distance measurements, point clouds, or device management, use **NCM**, which connects to the camera over USB networking.
 
-1. Connect the camera to your computer with a USB data cable and open the [online preview](https://maixsense.sipeed.com/d640/).
+1. Connect the camera to your computer with a USB data cable and open the [online preview](https://depth.sipeed.com/).
 2. Choose a connection mode at the top of the page. In **UVC**, allow camera access when prompted. In **NCM**, check that your computer recognizes the camera’s USB network connection.
 3. Select the device name in the upper left, for example `MSDxxxxxxx`. When the status shows **Previewing**, choose the views you want to see.
 

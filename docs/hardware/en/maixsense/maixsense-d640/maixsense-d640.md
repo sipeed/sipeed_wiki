@@ -76,7 +76,7 @@ The online preview can show depth and both infrared views together.
 
 ![Online preview showing depth and both infrared views](../../../assets/maixsense/maixsense-d640/ms-d640-web-three-view.jpg)
 
-Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [MaixSense D640 online preview](https://maixsense.sipeed.com/d640/) to view depth and infrared images in a browser. Use the SDK for programming.
+Start with [Quick Start](./quick-start.md) to connect the camera. Use MaixSense Tool to view images, measure distances, or record depth data. Open the [MaixSense D640 online preview](https://depth.sipeed.com/) to view depth and infrared images in a browser. Use the SDK for programming.
 
 | Tool | What it does |
 | :--- | :--- |

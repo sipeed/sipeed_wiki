@@ -72,7 +72,7 @@ find /dev -maxdepth 1 -name 'video*' -exec ls -l {} +
 
 第一次使用时，选 **UVC** 就能查看画面。想测距、看点云或管理设备时，选择 **NCM**（通过 USB 线建立的网络连接）。
 
-1. 用 USB 数据线将相机接到电脑，打开 [在线预览](https://maixsense.sipeed.com/d640/)。
+1. 用 USB 数据线将相机接到电脑，打开 [在线预览](https://depth.sipeed.com/)。
 2. 在页面顶部选择连接方式。选 **UVC** 时，按浏览器提示允许访问摄像头。选 **NCM** 时，确认电脑已识别相机的 USB 网络连接。
 3. 在左上角选择设备名，例如 `MSDxxxxxxx`。看到 **正在预览** 后，继续选择画面。
 
