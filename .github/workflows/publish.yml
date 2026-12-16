@@ -124,6 +124,45 @@ jobs:
             echo "WARN: cannot read refresh script from $GITHUB_SHA (continuing)."
           fi
 
+      # wiki.sipeed.com is moving from Qiniu to Alibaba Cloud CDN in front of the
+      # private OSS bucket below. Until the switch both origins get every build.
+      # No secrets: GitHub OIDC is exchanged for a short-lived RAM role session
+      # (repo variables ALIYUN_ROLE_ARN, ALIYUN_OIDC_PROVIDER_ARN, OSS_WIKI_BUCKET,
+      # OSS_REGION; the role may only write this bucket and refresh this domain).
+      - name: configure Alibaba Cloud credentials (OIDC)
+        id: aliyun
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: aliyun/configure-aliyun-credentials-action@v1.1.0
+        with:
+          role-to-assume: ${{ vars.ALIYUN_ROLE_ARN }}
+          oidc-provider-arn: ${{ vars.ALIYUN_OIDC_PROVIDER_ARN }}
+          role-session-name: sipeed-wiki-${{ github.run_id }}
+          # Outlive the uploads: an expired token turns them into 403s.
+          role-session-expiration: 3600
+
+      - name: upload to Alibaba Cloud OSS bucket
+        if: ${{ !cancelled() && steps.aliyun.outcome == 'success' }}
+        env:
+          OSS_WIKI_BUCKET: ${{ vars.OSS_WIKI_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION }}
+        run: |
+          set -euo pipefail
+          script="$RUNNER_TEMP/upload_oss.py"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:.github/scripts/upload_oss.py" > "$script"
+          # same sync rules as the Qiniu upload: against the bucket itself, stubs, errno-404
+          python3 "$script" --bucket "$OSS_WIKI_BUCKET" --region "$OSS_REGION" --overwritten-list "$RUNNER_TEMP/oss_overwritten.txt" "$WIKI_NEW_DIR"
+
+      # Best-effort, like the Qiniu refresh: never fails the deploy.
+      - name: refresh Alibaba Cloud CDN cache for overwritten files
+        if: ${{ !cancelled() && steps.aliyun.outcome == 'success' }}
+        run: |
+          script="$RUNNER_TEMP/refresh_aliyun_changed.py"
+          if git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:.github/scripts/refresh_aliyun_changed.py" > "$script"; then
+            python3 "$script" "$WIKI_OLD_DIR" "$WIKI_NEW_DIR" "$RUNNER_TEMP/oss_overwritten.txt" || echo "WARN: CDN refresh script failed (continuing)."
+          else
+            echo "WARN: cannot read refresh script from $GITHUB_SHA (continuing)."
+          fi
+
 
 #           SSHPATH="$HOME/.ssh"
 #           rm -rf "$SSHPATH"
