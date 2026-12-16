@@ -87,13 +87,9 @@ jobs:
           echo "== push to gh-pages branch now"
           git push origin HEAD:gh-pages --force
           echo "== push complete =="
-          echo "== upload to cloud server =="
-          pip3 install cos-python-sdk-v5
-          teedoc-upload --progress raw --cloud tencent --region ${{ secrets.TENCENT_REGION }} --bucket ${{ secrets.TENCENT_BUCKET }} --secret_id ${{ secrets.TENCENT_SECRET_ID }} --secret_key ${{ secrets.TENCENT_SECRET_KEY }} --old $old_out_dir ./
-          echo "== upload to gh-pages for pages service =="
 
-      # Same build also goes to the Qiniu bucket (migrating the CDN origin off
-      # COS). Runs before the CDN refresh so refreshed URLs fetch new content.
+      # Same build goes to the Qiniu bucket (the wiki.sipeed.com CDN origin).
+      # Runs before the CDN refresh so refreshed URLs fetch new content.
       - name: upload to Qiniu bucket
         env:
           QINIU_ACCESS_KEY: ${{ secrets.QINIU_ACCESS_KEY }}
@@ -108,7 +104,7 @@ jobs:
           # syncs against the bucket itself (self-healing), plus dir.html stubs and errno-404
           python3 "$script" --bucket "$QINIU_WIKI_BUCKET" --overwritten-list "$RUNNER_TEMP/qiniu_overwritten.txt" "$WIKI_NEW_DIR"
 
-      # wiki.sipeed.com is served by Qiniu CDN in front of COS. HTML/JSON/XML
+      # wiki.sipeed.com is served by Qiniu CDN. HTML/JSON/XML
       # expire within 10 minutes on their own; long-cached files (images, JS,
       # CSS, media) overwritten under the same name are refreshed here.
       # Best-effort: never fails the deploy.
