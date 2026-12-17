@@ -145,12 +145,14 @@ jobs:
         env:
           OSS_WIKI_BUCKET: ${{ vars.OSS_WIKI_BUCKET }}
           OSS_REGION: ${{ vars.OSS_REGION }}
+          # transfer acceleration: GitHub runners are far from cn-shenzhen
+          OSS_ENDPOINT: ${{ vars.OSS_ENDPOINT }}
         run: |
           set -euo pipefail
           script="$RUNNER_TEMP/upload_oss.py"
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:.github/scripts/upload_oss.py" > "$script"
           # same sync rules as the Qiniu upload: against the bucket itself, stubs, errno-404
-          python3 "$script" --bucket "$OSS_WIKI_BUCKET" --region "$OSS_REGION" --overwritten-list "$RUNNER_TEMP/oss_overwritten.txt" "$WIKI_NEW_DIR"
+          python3 "$script" --bucket "$OSS_WIKI_BUCKET" --region "$OSS_REGION" --endpoint "$OSS_ENDPOINT" --overwritten-list "$RUNNER_TEMP/oss_overwritten.txt" "$WIKI_NEW_DIR"
 
       # Best-effort, like the Qiniu refresh: never fails the deploy.
       - name: refresh Alibaba Cloud CDN cache for overwritten files
