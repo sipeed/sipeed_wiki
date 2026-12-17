@@ -20,7 +20,9 @@ aliyun/configure-aliyun-credentials-action via GitHub OIDC), never printed:
   ALIBABA_CLOUD_ACCESS_KEY_ID, ALIBABA_CLOUD_ACCESS_KEY_SECRET,
   ALIBABA_CLOUD_SECURITY_TOKEN (optional)
 
-Usage: upload_oss.py --bucket <b> --region <r> [--overwritten-list F] [--dry-run] <build_dir>
+Usage: upload_oss.py --bucket <b> --region <r> [--endpoint E] [--overwritten-list F] [--dry-run] <build_dir>
+  --endpoint  e.g. oss-accelerate.aliyuncs.com (transfer acceleration, for runners
+              outside mainland China); default oss-<region>.aliyuncs.com
 Exit code is non-zero if listing fails or any upload fails after retries.
 """
 import argparse
@@ -41,7 +43,8 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 RETRIES = 3
-WORKERS = 16
+WORKERS = 16        # local hashing
+UPLOAD_WORKERS = 4  # cross-border links stall under many parallel uploads
 
 STUB = """<!DOCTYPE html>
 <html><head><meta charset="utf-8"><meta name="robots" content="noindex">
@@ -105,9 +108,9 @@ def read_src(src):
 
 
 class Oss:
-    def __init__(self, bucket, region, ak, sk, token=""):
+    def __init__(self, bucket, region, ak, sk, token="", endpoint=""):
         self.bucket, self.ak, self.sk, self.token = bucket, ak, sk, token
-        self.host = "%s.oss-%s.aliyuncs.com" % (bucket, region)
+        self.host = "%s.%s" % (bucket, endpoint or "oss-%s.aliyuncs.com" % region)
 
     def request(self, method, key="", query=None, body=None, headers=None):
         """V1 header signature. query keys here are not sub-resources, so unsigned."""
@@ -128,7 +131,9 @@ class Oss:
             url += "?" + urllib.parse.urlencode(query, quote_via=urllib.parse.quote)
         req = urllib.request.Request(url, data=body, method=method, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            # socket timeout per read/write; allow for ~16 KB/s on big bodies
+            timeout = 60 + len(body or b"") // 16384
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.status, r.headers, r.read()
         except urllib.error.HTTPError as e:
             return e.code, e.headers, e.read()
@@ -182,6 +187,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bucket", required=True)
     ap.add_argument("--region", required=True)
+    ap.add_argument("--endpoint", default="")
     ap.add_argument("--overwritten-list", default="",
                     help="write keys whose content this run replaced (for CDN refresh)")
     ap.add_argument("--dry-run", action="store_true", help="list what would be uploaded, upload nothing")
@@ -195,7 +201,8 @@ def main():
     root = args.build_dir
     if not os.path.isfile(os.path.join(root, "index.html")):
         sys.exit("refusing to upload: %s/index.html not found" % root)
-    oss = Oss(args.bucket, args.region, ak, sk, os.environ.get("ALIBABA_CLOUD_SECURITY_TOKEN", ""))
+    oss = Oss(args.bucket, args.region, ak, sk, os.environ.get("ALIBABA_CLOUD_SECURITY_TOKEN", ""),
+              args.endpoint)
 
     want = wanted(root)
     try:
@@ -231,7 +238,7 @@ def main():
 
     start = time.time()
     failures, tried = [], []
-    with ThreadPoolExecutor(WORKERS) as ex:
+    with ThreadPoolExecutor(UPLOAD_WORKERS) as ex:
         for name, batch in (("assets", [k for k in todo if not is_page(k)]),
                             ("pages", [k for k in todo if is_page(k)])):
             tried += batch
