@@ -21,8 +21,8 @@ msgid "文档"
 msgstr "Docs"
 
 #: home.html:103
-msgid "预售"
-msgstr "Pre-order"
+msgid "购买"
+msgstr "Order"
 
 #: home.html:107
 msgid "/static/home/banner_slogic32u3.jpg"
@@ -430,6 +430,10 @@ msgstr "ATX-case-mountable IP-KVM"
 #: nanokvm.html:59
 msgid "https://item.taobao.com/item.htm?ft=t&id=902878081229"
 msgstr "https://www.aliexpress.com/item/1005008285472731.html"
+
+#: home.html:100
+msgid "https://item.taobao.com/item.htm?ft=t&id=1093779349345"
+msgstr "https://www.aliexpress.com/item/1005013569516571.html"
 
 #: nanokvm.html:68
 msgid "指尖上的USB KVM"
