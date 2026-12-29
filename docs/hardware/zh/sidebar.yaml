@@ -724,6 +724,10 @@ items:
             file: kvm/NanoKVM_Go/faq.md
         -   label: 文档更新日志
             file: kvm/NanoKVM_Go/changelog.md
+    -   label: NanoKVM-Air
+        items:
+        -   label: 简介
+            file: kvm/NanoKVM_Air/introduction.md
 -   label: Cluster
     items:
     -   label: NanoCluster
