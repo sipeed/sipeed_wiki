@@ -727,6 +727,8 @@ items:
         items:
         -   label: Introduction
             file: kvm/NanoKVM_Air/introduction.md
+        -   label: Quick Start
+            file: kvm/NanoKVM_Air/quick_start.md
         -   label: Documentation Changelog
             file: kvm/NanoKVM_Air/changelog.md
 -   label: Cluster

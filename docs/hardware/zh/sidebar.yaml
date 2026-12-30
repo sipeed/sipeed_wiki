@@ -728,6 +728,8 @@ items:
         items:
         -   label: 简介
             file: kvm/NanoKVM_Air/introduction.md
+        -   label: 快速上手
+            file: kvm/NanoKVM_Air/quick_start.md
         -   label: 文档更新日志
             file: kvm/NanoKVM_Air/changelog.md
 -   label: Cluster
