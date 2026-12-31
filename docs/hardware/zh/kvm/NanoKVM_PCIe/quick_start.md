@@ -76,32 +76,61 @@ NanoKVM-PCIe 包装内包含主机, 半高 PCIe 挡板, 两条 USBA-C线缆, 一
 
 ## WiFi 配网
 
-+ 此步骤仅适用于购买了带 WiFi 版本的 NanoKVM-PCIe, 其他版本会在 WiFi 图标位置显示 "--"
+> ⚠️ **注意：本节配图均为示意，二维码为淘宝商品链接，密码和 IP 非真实值，实际以设备屏幕为准。**
 
-+ 若您不便连接网线,NanoKVM-PCIe 提供了 AP 配网功能, 用手机连接 NanoKVM 创建的 AP -> 进入网页配置
-  具体操作流程如下:
-  1. 上电开机,等待出现主界面UI,当前 WiFi 状态没有亮起, 无 WiFi IP
-    ![](./../../../assets/NanoKVM/unbox/wifi0.jpg)
-  2. 用包装内附赠的小螺丝刀长按 PCIe 面板上的 BOOT 小孔按键 2s以上
-    ![](./../../../assets/NanoKVM/unbox/wifi1.jpg)
-  3. 等待出现 WiFi AP 二维码时, 扫码连接 AP
-    ![](./../../../assets/NanoKVM/unbox/wifi2.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi3.jpg)
-  4. 检测到手机连接成功后, OLED上将出现 Web 二维码, 扫码自动跳转到配置页面
-    ![](./../../../assets/NanoKVM/unbox/wifi5.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi6.jpg)
-  5. 输入 NanoKVM-PCIe 要连接的WiFi 帐号(SSID) 密码(Password), 点击OK, 即可完成配网
-    ![](./../../../assets/NanoKVM/unbox/wifi8.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi9.jpg)
-  注: 
-  + 若无法通过二维码连接AP, 可短按 BOOT 按键, OLED上将出现 AP SSID 和 PASS, 可使用手机系统设置连接
-    ![](./../../../assets/NanoKVM/unbox/wifi4.jpg)
-  + 若无法通过二维码打开网页, 可短按 BOOT 案件, OLED上将出现 WiFI 配置地址, 手机浏览器输入地址后配置
-    ![](./../../../assets/NanoKVM/unbox/wifi7.jpg)
-  + 若无法打开配置网页,请关闭移动数据后再试
-  + 如果 WiFi 帐号或密码设置错误, OLED上会回到步骤3, 请重新连接AP陪网
-  + 长按 BOOT 会退出 WiFi 配置界面
-  + 为保证安全,每次配置 WiFi 时, 都会生成一个随机AP密码, 建议按照上述流程完成配置
+仅带 WiFi 模块的 NanoKVM-PCIe 支持这个流程。没有选配 WiFi 模块的版本无法配网，OLED 主界面上的 WiFi 图标位置会显示 `--`。
+
+没有网线时，可以让 NanoKVM-PCIe 临时创建一个热点。用手机连上热点后，在手机页面里填写 NanoKVM-PCIe 要接入的 WiFi 名称和密码即可。开始前准备好：手机、要接入的 WiFi 名称和密码，以及包装里附赠的小螺丝刀。
+
+### 进入配网模式
+
+给 NanoKVM-PCIe 上电，等 OLED 显示主界面。用附赠的小螺丝刀按住 PCIe 面板上的 `BOOT` 小孔约 2 秒后松开，OLED 会显示 `WiFi AP is Starting..`。
+
+> 按住约 2 秒就松开。持续按住约 10 秒会重置设备密码。
+
+![NanoKVM-PCIe 面板上的 BOOT 小孔位置，红框标出](./../../../assets/NanoKVM/unbox/wifi-boot-button.webp)
+
+![OLED 显示 WiFi AP is Starting..](./../../../assets/NanoKVM/unbox/oled-wifi-ap-starting.webp)
+
+### 让手机连接 NanoKVM 热点
+
+等 OLED 显示 `WiFi` / `AP:` 二维码，用手机相机扫码。
+
+![OLED 显示 WiFi AP 二维码](./../../../assets/NanoKVM/unbox/oled-wifi-ap-qr.webp)
+
+手机上会弹出连接提示，按提示加入 `NanoKVM` 热点。
+
+![手机提示加入 NanoKVM 热点](./../../../assets/NanoKVM/unbox/wifi-phone-join-ap.webp)
+
+如果手机没有加入热点：在配网界面短按 `BOOT`，等 OLED 显示 `SSID:` / `PASS:`。然后到手机 WiFi 列表里手动连接 `NanoKVM`，密码填屏幕 `PASS:` 下方显示的数字。每次配网都会生成新的随机 AP 密码，以当前屏幕为准。
+
+![OLED 显示 AP 的 SSID 和 PASS](./../../../assets/NanoKVM/unbox/oled-ap-ssid-pass.webp)
+
+### 打开配置页面
+
+手机连上热点后，OLED 会显示 `Web:` 二维码。用手机扫描该二维码，按手机提示打开配置页面。
+
+![OLED 显示 Web 二维码](./../../../assets/NanoKVM/unbox/oled-web-qr.webp)
+
+如果打不开页面：先关闭手机的移动数据再试。仍不行时，在配网界面短按 `BOOT` 切到 `Config IP:` 页面，然后用手机浏览器打开屏幕上的 IP 地址。
+
+![OLED 显示 Config IP 页面](./../../../assets/NanoKVM/unbox/oled-config-ip.webp)
+
+### 填写要连接的 WiFi
+
+在配置页面填写 **NanoKVM-PCIe 要连接的 WiFi** 名称（SSID）和密码，点 `Ok`。这里填的是设备要接入的 WiFi，不是刚才手机连接的 `NanoKVM` 热点。
+
+![NanoKVM-PCIe WiFi 配置页面，点击 Ok](./../../../assets/NanoKVM/unbox/wifi-config-form.webp)
+
+页面提示成功后，按钮会显示 `Finished`。
+
+![WiFi 配置完成页面，按钮显示 Finished](./../../../assets/NanoKVM/unbox/wifi-config-success.webp)
+
+OLED 会自动退出配网界面，回到主界面。看到以 `W` 开头的 IP，就说明已经接入 WiFi。
+
+![OLED 主界面显示以 W 开头的 WiFi IP](./../../../assets/NanoKVM/unbox/oled-wifi-success.webp)
+
+> 连接失败时，OLED 会重新显示 WiFi AP 二维码，手机重新连接 `NanoKVM` 热点后再试。要退出配网界面，长按 `BOOT` 约 2 秒。
 
 ## 更新
 
