@@ -3,6 +3,10 @@ title: Tang Nano Examples
 tags: Tang Nano, example, guide
 keywords: Tang Nano，example
 update:
+  - date: 2026-12-31
+    author: Taras Tkachenko
+    content:
+      - Add links to the FPGA SIM browser simulator guide
   - date: 2023-01-09
     author: wonder
     content:
@@ -63,6 +67,7 @@ Github: https://github.com/sipeed/TangNano-9K-example
 - HDMI display : [Examples of PicoRV](./../Tang-Nano-9K/examples/picorv)
 - Litex on Tang Nano 9K : https://github.com/litex-hub/litex-boards
 - Powerful NeoRV32 riscv core on 9K: [NEORV32](./../Tang-Nano-9K/examples/neorv32)
+- Try a design without a board: [Simulate Tang Nano 20K/9K in your browser (FPGA SIM)](./fpga-sim)
 
 Partner tutorials:
 <a href="https://learn.lushaylabs.com/tang-nano-series/"><img src="./../../../zh/tang/common-doc/assets/lushaylab_logo.png" alt="lushaylab_logo" width="35%"></a>
@@ -93,6 +98,7 @@ Github: https://github.com/sipeed/TangNano-20K-example
 
 - [Unbox device](https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/example/unbox.html)
 - [Drive led](https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/example/led.html)
+- Try a design without a board: [Simulate Tang Nano 20K/9K in your browser (FPGA SIM)](./fpga-sim)
 
 ## End
 
