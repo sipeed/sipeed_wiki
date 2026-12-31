@@ -503,6 +503,8 @@ items:
             file: ThermalCam/T160/AI_Control.md
         -   label: 常见问题
             file: ThermalCam/T160/FAQ.md
+    -   label: Acoustic SoundRay64
+        file: maixsense/soundray64/readme.md
 -   label: SLogic
     items:
     -   label: SLogic Combo 8

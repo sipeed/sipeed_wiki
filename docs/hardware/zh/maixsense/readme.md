@@ -1,7 +1,12 @@
 ---
 title: MaixSense 系列
-keywords: MaixSense, ToF, 双目, 深度相机, 热成像, 声场成像, X 光, MS-A010, MS-A075V, MS-D640, MS-T256S, MS-T160, NanoXray
+keywords: MaixSense, ToF, 双目, 深度相机, 热成像, 声场成像, X 光, MS-A010, MS-A075V, MS-D640, MS-T256S, MS-T160, SoundRay64, NanoXray
 update:
+  - date: 2026-12-31
+    version: v1.1
+    author: Sipeed
+    content:
+      - 声场成像栏位接入 SoundRay64 文档入口
   - date: 2026-11-18
     version: v1.0
     author: Sipeed
@@ -22,7 +27,7 @@ MaixSense 是 Sipeed 的成像感知产品线，把人眼看不到的信息变�
 | ToF 深度 | 每个像素到物体的距离 | [MS-A010](./maixsense-a010/maixsense-a010.md)、[MS-A075V](./maixsense-a075v/maixsense-a075v.md) | 在售 |
 | 双目深度 | 每个像素到物体的距离 | [MS-D640](./maixsense-d640/maixsense-d640.md) | 即将发布 |
 | 红外热成像 | 物体表面的温度 | [MS-T256S](../ThermalCam/T256s/Intro.md)、[MS-T160](../ThermalCam/T160/Introduction.md) | MS-T256S 在售，MS-T160 即将发布 |
-| 声场成像 | 声音从哪里发出 | — | 研发中 |
+| 声场成像 | 声音从哪里发出 | [SoundRay64](./soundray64/readme.md) | 预售中 |
 | X 光成像 | 物体内部的结构 | [NanoXray](https://sipeed.com/nanoxray) | 产品定义中，征集意见 |
 
 声场成像和 X 光成像是正在开发的新方向，产品发布后会在这里补充文档。
