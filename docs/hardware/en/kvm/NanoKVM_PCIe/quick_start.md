@@ -74,32 +74,61 @@ Note: Some early users of the NanoKVM-PCIe with a full-height PCIe bracket may e
 
 ## WiFi Configuration
 
-+ This step is only applicable to the NanoKVM-PCIe version with WiFi; other versions will display "--" in the WiFi icon position.
+> ⚠️ **Note: The images in this section are illustrative only. The QR codes point to the NanoKVM-PCIe product page on AliExpress. The passwords and IP addresses are placeholders; refer to the device screen for the actual values.**
 
-+ If you are unable to connect an Ethernet cable, NanoKVM-PCIe provides an AP configuration function. Connect your phone to the AP created by NanoKVM -> enter the web configuration.
-  The specific steps are as follows:
-  1. Power on the device and wait for the main UI to appear. The current WiFi status will not be lit, indicating no WiFi IP.
-    ![](./../../../assets/NanoKVM/unbox/wifi0.jpg)
-  2. Use the included small screwdriver to press and hold the BOOT button in the PCIe panel for more than 2 seconds.
-    ![](./../../../assets/NanoKVM/unbox/wifi1.jpg)
-  3. Wait for the WiFi AP QR code to appear, then scan the code to connect to the AP.
-    ![](./../../../assets/NanoKVM/unbox/wifi2.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi3.jpg)
-  4. Once your phone is successfully connected, a web QR code will appear on the OLED display. Scan the code to automatically redirect to the configuration page.
-    ![](./../../../assets/NanoKVM/unbox/wifi5.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi6.jpg)
-  5. Enter the WiFi account (SSID) and password for the NanoKVM-PCIe, then click OK to complete the configuration.
-    ![](./../../../assets/NanoKVM/unbox/wifi8.jpg)
-    ![](./../../../assets/NanoKVM/unbox/wifi9.jpg)
-  
-  Note:
-  + If you cannot connect to the AP via the QR code, you can short-press the BOOT button. The OLED will display the AP SSID and password, which can be used to connect through your phone's system settings.
-  + If you cannot open the webpage via the QR code, you can short-press the BOOT button, and the OLED will display the WiFi configuration address. Enter this address in your phone's browser to configure.
-    ![](./../../../assets/NanoKVM/unbox/wifi7.jpg)
-  + If you cannot open the configuration webpage, please turn off mobile data and try again.
-  + If the WiFi account or password is set incorrectly, the OLED will return to step 3. Please reconnect to the AP for configuration.
-  + Long pressing the BOOT button will exit the WiFi configuration interface.
-  + For security reasons, a random AP password will be generated each time you configure WiFi. It is recommended to follow the above steps to complete the configuration.
+This procedure applies only to the NanoKVM-PCIe with the WiFi module. Units ordered without the WiFi module cannot use this procedure; the WiFi icon position on the OLED main screen shows `--`.
+
+If you do not have an Ethernet cable available, you can let the NanoKVM-PCIe create a temporary hotspot. Connect your phone to the hotspot, then enter the name and password of the WiFi network that the NanoKVM-PCIe should join. Before you start, have your phone, the name and password of the target WiFi network, and the small screwdriver included in the package ready.
+
+### Enter Configuration Mode
+
+Power on the NanoKVM-PCIe and wait for the OLED to show the main screen. Use the included small screwdriver to press and hold the `BOOT` pinhole on the PCIe bracket for about 2 seconds, then release it. The OLED will show `WiFi AP is Starting..`.
+
+> Press for about 2 seconds, then release. Holding it for about 10 seconds resets the device password.
+
+![The BOOT pinhole on the NanoKVM-PCIe bracket, marked by a red box](./../../../assets/NanoKVM/unbox/wifi-boot-button.webp)
+
+![OLED showing WiFi AP is Starting..](./../../../assets/NanoKVM/unbox/oled-wifi-ap-starting.webp)
+
+### Connect Your Phone to the NanoKVM Hotspot
+
+Wait for the OLED to show the `WiFi` / `AP:` QR code, then scan it with your phone camera.
+
+![OLED showing the WiFi AP QR code](./../../../assets/NanoKVM/unbox/oled-wifi-ap-qr_en.webp)
+
+Your phone will prompt you to join the `NanoKVM` hotspot. Follow the prompt.
+
+![Phone prompt to join the NanoKVM hotspot](./../../../assets/NanoKVM/unbox/wifi-phone-join-ap_en.webp)
+
+If your phone does not join the hotspot: short-press `BOOT` on the configuration screen and wait until the OLED shows `SSID:` / `PASS:`. Then connect to `NanoKVM` manually from your phone's WiFi list and enter the digits shown below `PASS` as the password. A new random AP password is generated for each configuration, so always use the password shown on the current screen.
+
+![OLED showing the AP SSID and PASS](./../../../assets/NanoKVM/unbox/oled-ap-ssid-pass.webp)
+
+### Open the Configuration Page
+
+After your phone joins the hotspot, the OLED will show a `Web:` QR code. Scan it with your phone and follow the prompt to open the configuration page.
+
+![OLED showing the Web QR code](./../../../assets/NanoKVM/unbox/oled-web-qr_en.webp)
+
+If the page does not open, turn off mobile data on your phone and try again. If it still does not open, short-press `BOOT` on the configuration screen to switch to the `Config IP:` page, then open the IP address shown on the screen in your phone browser.
+
+![OLED showing the Config IP page](./../../../assets/NanoKVM/unbox/oled-config-ip.webp)
+
+### Enter the Target WiFi Network
+
+On the configuration page, enter the name (SSID) and password of the **WiFi network that the NanoKVM-PCIe should join**, then click `Ok`. This is the target WiFi network, not the `NanoKVM` hotspot your phone just joined.
+
+![NanoKVM-PCIe WiFi configuration page with the Ok button](./../../../assets/NanoKVM/unbox/wifi-config-form.webp)
+
+Once the page confirms the connection, the button changes to `Finished`.
+
+![WiFi configuration success page with the Finished button](./../../../assets/NanoKVM/unbox/wifi-config-success.webp)
+
+After the connection succeeds, the device will automatically exit the configuration screen and the OLED will return to the main screen. An IP address beginning with `W` means the NanoKVM-PCIe has joined the WiFi network.
+
+![OLED main screen showing a WiFi IP beginning with W](./../../../assets/NanoKVM/unbox/oled-wifi-success.webp)
+
+> If the connection fails, the OLED will show the WiFi AP QR code again. Reconnect your phone to the `NanoKVM` hotspot and try again. To exit the configuration screen, press and hold `BOOT` for about 2 seconds.
 
 ## Updates
 
