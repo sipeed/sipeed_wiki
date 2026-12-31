@@ -94,13 +94,15 @@
 <script lang="ts">
   const data = {
     head: [
-      // 图片分辨率为： 1800x600， 左右两边各留 200px 不包含实际内容只有背景，中间 1400px 是内容
-      // 产品动态按发布时间倒序排列，只展示最新 8 条；更早的产品 banner 仍保留在仓库与下方注释中，便于需要时恢复。
+      // 图片分辨率为： 1400x600
+      // 产品动态按发布时间/优先级展示最新 8 条；更早的产品 banner 仍保留在仓库与下方注释中，便于需要时恢复。
       {
-        img: "{{_('/static/home/banner_nanokvm_go.jpg')}}",
+        img: "{{_('/static/home/banner_thermal_series.jpg')}}",
         btns: [
-          { lable: "{{_('文档')}}", link: "/nanokvmgo" },
-          { lable: "{{_('购买')}}", link: "{{_('https://item.taobao.com/item.htm?ft=t&id=1093779349345')}}" },
+          { lable: "{{_('T160 文档')}}", link: "/t160" },
+          { lable: "{{_('T256s 文档')}}", link: "/t256s" },
+          { lable: "{{_('T640 文档')}}", link: "/t640" },
+          { lable: "{{_('预售')}}", link: "https://sipeed.com/t160-t640/" },
         ],
       },
       {
@@ -111,13 +113,6 @@
         ],
       },
       {
-        img: "{{_('/static/home/banner_t256s.jpg')}}",
-        btns: [
-          { lable: "{{_('文档')}}", link: "/t256s" },
-          { lable: "{{_('购买')}}", link: "{{_('https://item.taobao.com/item.htm?abbucket=17&id=1042038028765')}}" },
-        ],
-      },
-      {
         img: "{{_('/static/home/banner_maixcam2.jpg')}}",
         btns: [
           { lable: "{{_('硬件文档')}}", link: "{{_('/maixcam2')}}" },
@@ -125,31 +120,50 @@
         ],
       },
       {
-        img: "{{_('/static/home/banner_slogic16u3.jpg')}}",
+        img: "{{_('/static/home/banner_nanokvm_series.jpg')}}",
         btns: [
-          { lable: "{{_('文档')}}", link: "/slogic16u3" },
-          { lable: "{{_('购买')}}", link: "{{_('https://item.taobao.com/item.htm?id=994512536278')}}" },
+          { lable: "{{_('Go 文档')}}", link: "/nanokvmgo" },
+          { lable: "{{_('Air 文档')}}", link: "/nanokvmair" },
+          { lable: "{{_('Pro 文档')}}", link: "/nanokvmpro" },
+          { lable: "{{_('Air 预售')}}", link: "https://sipeed.com/nanokvm-air/" },
         ],
       },
       {
-        img: "{{_('/static/home/banner_nanokvm_pro.jpg')}}",
+        img: "{{_('/static/home/banner_nanokvm_rack.jpg')}}",
         btns: [
-          { lable: "{{_('文档')}}", link: "/nanokvmpro" },
+          { lable: "{{_('文档')}}", link: "/nanokvmrack" },
+          { lable: "{{_('预售')}}", link: "https://sipeed.com/nanokvm-rack/" },
         ],
       },
       {
-        img: "{{_('/static/home/banner_maixiv_m4.jpg')}}",
+        img: "{{_('/static/home/banner_soundray64.jpg')}}",
         btns: [
-          { lable: "{{_('文档')}}", link: "/m4cdock" },
+          { lable: "{{_('文档')}}", link: "/soundray64" },
+          { lable: "{{_('预售')}}", link: "https://sipeed.com/soundray64/" },
         ],
       },
       {
-        img: "{{_('/static/home/banner_nanocluster.jpg')}}",
+        img: "{{_('/static/home/banner_d640.jpg')}}",
         btns: [
-          { lable: "{{_('文档')}}", link: "/nanocluster" },
+          { lable: "{{_('文档')}}", link: "/d640" },
+          { lable: "{{_('在线预览')}}", link: "https://depth.sipeed.com/" },
+        ],
+      },
+      {
+        img: "{{_('/static/home/banner_maixstation.jpg')}}",
+        btns: [
+          { lable: "{{_('在线体验')}}", link: "https://trial.sipeed.com/" },
+          { lable: "{{_('文档')}}", link: "/maixstation" },
+          { lable: "{{_('众筹')}}", link: "https://www.kickstarter.com/projects/sipeed/maixstation-the-most-efficient-local-ai-at-every-scale" },
         ],
       },
       // ---- 以下为更早的产品 banner，暂不展示，保留以便恢复 ----
+      // NanoKVM-Go   : /static/home/banner_nanokvm_go.jpg    -> /nanokvmgo (已并入 NanoKVM 三合一)
+      // Thermal T256s: /static/home/banner_t256s.jpg         -> /t256s (已并入热成像三机合一)
+      // SLogic16U3   : /static/home/banner_slogic16u3.jpg    -> /slogic16u3
+      // NanoKVM-Pro  : /static/home/banner_nanokvm_pro.jpg   -> /nanokvmpro (已并入 NanoKVM 三合一)
+      // MaixIV M4    : /static/home/banner_maixiv_m4.jpg     -> /m4cdock
+      // NanoCluster  : /static/home/banner_nanocluster.jpg   -> /nanocluster
       // MaixCAM-Pro  : /static/home/banner_maixcam_pro.jpg   -> /maixcam-pro , /maixpy/
       // Tang Console : /static/home/banner_tang_console.jpg  -> /tangconsole
       // NanoKVM      : /static/home/banner_nanokvm_zh.jpg    -> /nanokvm

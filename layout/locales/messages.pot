@@ -3,108 +3,125 @@ msgid "翻译内容"
 msgstr ""
 
 #: home.html:100
-msgid "/static/home/banner_nanokvm_go.jpg"
+msgid "/static/home/banner_thermal_series.jpg"
 msgstr ""
 
-#: home.html:102 home.html:109 home.html:116 home.html:130 home.html:137
-#: home.html:143 home.html:149 licheepi.html:217 licheepi.html:238
-#: licheepi.html:254 licheepi.html:275 licheepi.html:291 licheepi.html:307
-#: maix.html:245 maix.html:262 maix.html:303 maix.html:320 maix.html:341
-#: maix.html:358 modules.html:39 modules.html:56 nanokvm.html:37
-#: nanokvm.html:54 nanokvm.html:71 nanokvm.html:88 nanokvm.html:105
-#: others.html:38 sipeedsense.html:40 sipeedsense.html:56 sipeedsense.html:72
-#: sipeedsense.html:88 sipeedsense.html:99 slogic.html:37 slogic.html:54
-#: slogic.html:71 tang.html:171 tang.html:187 tang.html:203 tang.html:219
-#: tang.html:235 tang.html:251 tang.html:267 tang.html:283 tang.html:299
-#: tang.html:315
-msgid "文档"
+#: home.html:102
+msgid "T160 文档"
 msgstr ""
 
 #: home.html:103
+msgid "T256s 文档"
+msgstr ""
+
+#: home.html:104
+msgid "T640 文档"
+msgstr ""
+
+#: home.html:105 home.html:135 home.html:142 nanokvm.html:126 nanokvm.html:143
+#: sipeedsense.html:114
 msgid "预售"
 msgstr ""
 
-#: home.html:107
+#: home.html:109
 msgid "/static/home/banner_slogic32u3.jpg"
 msgstr ""
 
-#: home.html:110 slogic.html:75
+#: home.html:111 home.html:134 home.html:141 home.html:148 home.html:156
+#: licheepi.html:217 licheepi.html:238 licheepi.html:254 licheepi.html:275
+#: licheepi.html:291 licheepi.html:307 maix.html:245 maix.html:262
+#: maix.html:303 maix.html:320 maix.html:341 maix.html:358 modules.html:39
+#: modules.html:56 nanokvm.html:37 nanokvm.html:54 nanokvm.html:71
+#: nanokvm.html:88 nanokvm.html:105 nanokvm.html:122 nanokvm.html:139
+#: others.html:38 sipeedsense.html:40 sipeedsense.html:56 sipeedsense.html:72
+#: sipeedsense.html:88 sipeedsense.html:99 sipeedsense.html:110 slogic.html:37
+#: slogic.html:54 slogic.html:71 tang.html:171 tang.html:187 tang.html:203
+#: tang.html:219 tang.html:235 tang.html:251 tang.html:267 tang.html:283
+#: tang.html:299 tang.html:315
+msgid "文档"
+msgstr ""
+
+#: home.html:112 home.html:157 slogic.html:75
 msgid "众筹"
 msgstr ""
 
-#: home.html:114
-msgid "/static/home/banner_t256s.jpg"
-msgstr ""
-
-#: home.html:117 home.html:131 licheepi.html:221 licheepi.html:242
-#: licheepi.html:258 licheepi.html:279 licheepi.html:295 licheepi.html:311
-#: maix.html:196 maix.html:213 maix.html:230 maix.html:307 maix.html:328
-#: maix.html:345 maix.html:362 modules.html:44 modules.html:60 nanokvm.html:41
-#: nanokvm.html:58 nanokvm.html:75 nanokvm.html:92 nanokvm.html:109
-#: others.html:42 sipeedsense.html:44 sipeedsense.html:60 sipeedsense.html:76
-#: slogic.html:41 slogic.html:58 tang.html:175 tang.html:191 tang.html:207
-#: tang.html:223 tang.html:239 tang.html:255 tang.html:271 tang.html:287
-#: tang.html:303 tang.html:319
-msgid "购买"
-msgstr ""
-
-#: home.html:117
-msgid "https://item.taobao.com/item.htm?abbucket=17&id=1042038028765"
-msgstr ""
-
-#: home.html:121
+#: home.html:116
 msgid "/static/home/banner_maixcam2.jpg"
 msgstr ""
 
-#: home.html:123
+#: home.html:118
 msgid "硬件文档"
 msgstr ""
 
-#: home.html:123
+#: home.html:118
 msgid "/maixcam2"
 msgstr ""
 
-#: home.html:124
+#: home.html:119
 msgid "/maixpy/"
 msgstr ""
 
+#: home.html:123
+msgid "/static/home/banner_nanokvm_series.jpg"
+msgstr ""
+
+#: home.html:125
+msgid "Go 文档"
+msgstr ""
+
+#: home.html:126
+msgid "Air 文档"
+msgstr ""
+
+#: home.html:127
+msgid "Pro 文档"
+msgstr ""
+
 #: home.html:128
-msgid "/static/home/banner_slogic16u3.jpg"
+msgid "Air 预售"
 msgstr ""
 
-#: home.html:131 slogic.html:59
-msgid "https://item.taobao.com/item.htm?id=994512536278"
+#: home.html:132
+msgid "/static/home/banner_nanokvm_rack.jpg"
 msgstr ""
 
-#: home.html:135
-msgid "/static/home/banner_nanokvm_pro.jpg"
+#: home.html:139
+msgid "/static/home/banner_soundray64.jpg"
 msgstr ""
 
-#: home.html:141
-msgid "/static/home/banner_maixiv_m4.jpg"
+#: home.html:146
+msgid "/static/home/banner_d640.jpg"
 msgstr ""
 
-#: home.html:147
-msgid "/static/home/banner_nanocluster.jpg"
+#: home.html:149
+msgid "在线预览"
 msgstr ""
 
-#: home.html:166
+#: home.html:153
+msgid "/static/home/banner_maixstation.jpg"
+msgstr ""
+
+#: home.html:155
+msgid "在线体验"
+msgstr ""
+
+#: home.html:180
 msgid "产品动态"
 msgstr ""
 
-#: home.html:170
+#: home.html:184
 msgid "Maix AI 视觉"
 msgstr ""
 
-#: home.html:186 nanokvm.html:4
+#: home.html:200 nanokvm.html:4
 msgid "NanoKVM"
 msgstr ""
 
-#: home.html:190
+#: home.html:204
 msgid "SLogic"
 msgstr ""
 
-#: home.html:194
+#: home.html:208
 msgid "模块"
 msgstr ""
 
@@ -193,6 +210,18 @@ msgstr ""
 
 #: licheepi.html:214
 msgid "高性能 RISC-V@1.85GHz x4 开发板/平板/笔记本电脑"
+msgstr ""
+
+#: licheepi.html:221 licheepi.html:242 licheepi.html:258 licheepi.html:279
+#: licheepi.html:295 licheepi.html:311 maix.html:196 maix.html:213
+#: maix.html:230 maix.html:307 maix.html:328 maix.html:345 maix.html:362
+#: modules.html:44 modules.html:60 nanokvm.html:41 nanokvm.html:58
+#: nanokvm.html:75 nanokvm.html:92 nanokvm.html:109 others.html:42
+#: sipeedsense.html:44 sipeedsense.html:60 sipeedsense.html:76 slogic.html:41
+#: slogic.html:58 tang.html:175 tang.html:191 tang.html:207 tang.html:223
+#: tang.html:239 tang.html:255 tang.html:271 tang.html:287 tang.html:303
+#: tang.html:319
+msgid "购买"
 msgstr ""
 
 #: licheepi.html:222
@@ -436,6 +465,14 @@ msgid ""
 "native-4k-usb-c-kvm?ref=2804x3"
 msgstr ""
 
+#: nanokvm.html:119
+msgid "轻巧全能，双模连接IP-KVM"
+msgstr ""
+
+#: nanokvm.html:136
+msgid "八口高集成度1U机柜式IP-KVM"
+msgstr ""
+
 #: others.html:24
 msgid "其它未列出的产品请进入"
 msgstr ""
@@ -476,12 +513,20 @@ msgstr ""
 msgid "普惠型热成像插件"
 msgstr ""
 
+#: sipeedsense.html:107
+msgid "旗舰高清热成像摄像头"
+msgstr ""
+
 #: slogic.html:4
 msgid "SLogic 逻辑分析仪系列"
 msgstr ""
 
 #: slogic.html:51
 msgid "16通道 5Gbps 高速USB3逻辑分析仪"
+msgstr ""
+
+#: slogic.html:59
+msgid "https://item.taobao.com/item.htm?id=994512536278"
 msgstr ""
 
 #: slogic.html:68

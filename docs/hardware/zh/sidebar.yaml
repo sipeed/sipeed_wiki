@@ -503,6 +503,8 @@ items:
             file: ThermalCam/T160/AI_Control.md
         -   label: 常见问题
             file: ThermalCam/T160/FAQ.md
+    -   label: Thermal MS-T640
+        file: ThermalCam/T640/Introduction.md
     -   label: Acoustic SoundRay64
         file: maixsense/soundray64/readme.md
 -   label: SLogic
@@ -734,6 +736,10 @@ items:
             file: kvm/NanoKVM_Air/quick_start.md
         -   label: 文档更新日志
             file: kvm/NanoKVM_Air/changelog.md
+    -   label: NanoKVM-Rack
+        items:
+        -   label: 简介
+            file: kvm/NanoKVM_Rack/introduction.md
 -   label: Cluster
     items:
     -   label: NanoCluster

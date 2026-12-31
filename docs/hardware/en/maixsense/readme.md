@@ -1,11 +1,12 @@
 ---
 title: MaixSense Series
-keywords: MaixSense, ToF, stereo camera, depth camera, thermal camera, acoustic imaging, X-ray, MS-A010, MS-A075V, MS-D640, MS-T256S, MS-T160, SoundRay64, NanoXray
+keywords: MaixSense, ToF, stereo camera, depth camera, thermal camera, acoustic imaging, X-ray, MS-A010, MS-A075V, MS-D640, MS-T256S, MS-T160, MS-T640, SoundRay64, NanoXray
 update:
   - date: 2026-12-31
-    version: v1.1
+    version: v1.2
     author: Sipeed
     content:
+      - Link MS-T640 under thermal imaging in the product overview
       - Link SoundRay64 under acoustic imaging in the product overview
   - date: 2026-11-18
     version: v1.0
@@ -26,7 +27,7 @@ Most products work as soon as you plug them into USB, and they expose open data 
 | :--- | :--- | :--- | :--- |
 | ToF depth | Distance to the object at every pixel | [MS-A010](./maixsense-a010/maixsense-a010.md), [MS-A075V](./maixsense-a075v/maixsense-a075v.md) | On sale |
 | Stereo depth | Distance to the object at every pixel | [MS-D640](../../zh/maixsense/maixsense-d640/maixsense-d640.md) | Coming soon |
-| Thermal | Surface temperature | [MS-T256S](../ThermalCam/T256s/Intro.md), [MS-T160](../ThermalCam/T160/Introduction.md) | MS-T256S on sale, MS-T160 coming soon |
+| Thermal | Surface temperature | [MS-T256S](../ThermalCam/T256s/Intro.md), [MS-T160](../ThermalCam/T160/Introduction.md), [MS-T640](../ThermalCam/T640/Introduction.md) | MS-T256S on sale; MS-T160 / MS-T640 in presale |
 | Acoustic | Where a sound comes from | [SoundRay64](./soundray64/readme.md) | Presale |
 | X-ray | Internal structure | [NanoXray](https://sipeed.com/nanoxray) | In definition, feedback welcome |
 
