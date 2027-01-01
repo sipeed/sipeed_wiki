@@ -3,6 +3,10 @@ title: Tang Nano 系列例程
 tags: Tang Nano, example, guide
 keywords: Tang Nano，example
 update:
+  - date: 2026-12-31
+    author: Taras Tkachenko
+    content:
+      - 添加 FPGA SIM 浏览器仿真指南链接
   - date: 2023-01-09
     author: wonder
     content:
@@ -54,6 +58,7 @@ Github: https://github.com/sipeed/TangNano-9K-example
 - [FPGA驱动1.14 SPI屏幕工程](./../Tang-Nano-9K/examples/spi_lcd)
 - HDMI 示例：参考 [PicoRV 在9K上运行的示例](./../Tang-Nano-9K/examples/picorv)
 - litex 在 9K 支持：https://github.com/litex-hub/litex-boards
+- 没有开发板也能试跑设计：[在浏览器中仿真 Tang Nano 20K/9K（FPGA SIM）](./fpga-sim)
 
 [Lushay Labs](https://lushaylabs.com/) 有意做以太网、图形卡或者双核处理器的 FPGA 开发教程计划，有意者可以阅读本文末尾处他们提供的 [部分教程](#lushay-labs) 来了解他们。有兴趣参与项目的话可以发邮件到 `contact@lushaylabs.com` 
 
@@ -63,6 +68,7 @@ Github: https://github.com/sipeed/TangNano-20K-example
 
 - [开箱使用](https://wiki.sipeed.com/hardware/zh/tang/tang-nano-20k/example/unbox.html)
 - [点灯例程](https://wiki.sipeed.com/hardware/zh/tang/tang-nano-20k/example/led.html)
+- 没有开发板也能试跑设计：[在浏览器中仿真 Tang Nano 20K/9K（FPGA SIM）](./fpga-sim)
 
 ## 哔哩哔哩视频
 

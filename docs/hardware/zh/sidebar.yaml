@@ -343,6 +343,8 @@ items:
         -   label: 例程汇总
             file: tang/common-doc/examples.md
             target: _blank
+        -   label: 浏览器仿真 (FPGA SIM)
+            file: tang/common-doc/fpga-sim.md
         -   label: 常见问题
             file: tang/common-doc/questions.md
         -   label: 更新板载调试器

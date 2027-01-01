@@ -337,6 +337,8 @@ items:
         -   label: Tang Nano examples
             file: tang/common-doc/examples.md
             target: _blank
+        -   label: Simulate in browser (FPGA SIM)
+            file: tang/common-doc/fpga-sim.md
         -   label: Questions&Answers
             file: tang/common-doc/questions.md
             target: _blank
